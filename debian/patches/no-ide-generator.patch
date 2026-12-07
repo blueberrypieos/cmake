@@ -1,0 +1,68 @@
+Description: Build without the IDE project generator
+ The IDE project generator includes the ApplicationServices headers, and the
+ CMake library links the CoreServices framework. PIE has neither, so the
+ build fails. Leave out the generator and the framework.
+Author: The Blueberry Pie OS Authors
+Forwarded: not-needed
+Last-Update: 2026-12-07
+---
+--- a/Source/CMakeLists.txt
++++ b/Source/CMakeLists.txt
+@@ -1,5 +1,6 @@
+ # Distributed under the OSI-approved BSD 3-Clause License.  See accompanying
+ # file LICENSE.rst or https://cmake.org/licensing for details.
++# Modified 2026-12-07: Removed the IDE project generator and the CoreServices framework (BSD-3-Clause licence).
+ 
+ # To ensure maximum portability across various compilers and platforms
+ # deactivate any compiler extensions.  Skip this for QNX, where additional
+@@ -983,21 +984,6 @@
+     )
+ endif()
+ 
+-# Xcode only works on Apple
+-if(APPLE)
+-  target_sources(
+-    CMakeLib
+-    PRIVATE
+-      cmXCodeObject.cxx
+-      cmXCode21Object.cxx
+-      cmXCodeScheme.cxx
+-      cmGlobalXCodeGenerator.cxx
+-      cmGlobalXCodeGenerator.h
+-      cmLocalXCodeGenerator.cxx
+-      cmLocalXCodeGenerator.h
+-    )
+-endif()
+-
+ if(WIN32)
+   target_sources(
+     CMakeLib
+@@ -1161,7 +1147,6 @@
+ # On Apple we need CoreFoundation and CoreServices
+ if(APPLE)
+   target_link_libraries(CMakeLib PUBLIC "-framework CoreFoundation")
+-  target_link_libraries(CMakeLib PUBLIC "-framework CoreServices")
+ endif()
+ 
+ if(WIN32 AND NOT UNIX)
+--- a/Source/cmake.cxx
++++ b/Source/cmake.cxx
+@@ -1,5 +1,6 @@
+ /* Distributed under the OSI-approved BSD 3-Clause License.  See accompanying
+    file LICENSE.rst or https://cmake.org/licensing for details.  */
++/* Modified 2026-12-07: Removed the IDE project generator (BSD-3-Clause licence). */
+ #include "cmake.h"
+ 
+ #include <algorithm>
+@@ -143,11 +144,6 @@
+ #endif
+ 
+ #if defined(__APPLE__)
+-#  if !defined(CMAKE_BOOTSTRAP)
+-#    include "cmGlobalXCodeGenerator.h"
+-
+-#    define CMAKE_USE_XCODE 1
+-#  endif
+ #  include <sys/resource.h>
+ #  include <sys/time.h>
+ #endif

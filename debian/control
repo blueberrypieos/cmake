@@ -1,0 +1,24 @@
+# SPDX-License-Identifier: BSD-2-Clause
+# Copyright (c) 2026 The Blueberry Pie OS Authors
+Source: cmake
+Section: community/devel
+Priority: optional
+Maintainer: Maxwell <maxwell@blueberrypieos.com>
+Build-Depends: pietoolchain-host (>= 0.3.3), pietoolchain-sdk (>= 0.3.1),
+ cmake:native, ninja-build:native, pkgconf:native, python3-sphinx,
+ curl-dev (>= 166.0.0.0.1+ds1-1), libexpat-dev (>= 2.11.0+ds1-1)
+Standards-Version: 4.7.4
+Homepage: https://cmake.org/
+Vcs-Git: https://github.com/blueberrypieos/cmake.git -b blueberry-pie-os/latest
+Vcs-Browser: https://github.com/blueberrypieos/cmake
+Rules-Requires-Root: no
+
+Package: cmake
+Architecture: darwin-arm64
+Depends: corefoundation (>= 1153.18+ds1-2), curl (>= 166.0.0.0.1+ds1-1),
+ libarchive (>= 167.120.3+ds1-2), libcxx, libexpat (>= 2.11.0+ds1-1),
+ libsystem (>= 1356-3), zlib (>= 1.4+ds1-1)
+Description: cross-platform build system
+ CMake configures software projects and generates native build files.
+ Includes cmake, the CTest test runner, CPack packaging tools, modules,
+ command-line help and manual pages.

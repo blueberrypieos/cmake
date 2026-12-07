@@ -1,0 +1,2765 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: CMake
+Source: https://gitlab.kitware.com/cmake/cmake
+ tag v4.5.1 (commit 2803b0fd98c2b0e000d36ef834cf5c2d4992e653)
+Files-Excluded: *
+Files-Included:
+ Auxiliary/CMakeLists.txt
+ Auxiliary/bash-completion/*
+ Auxiliary/cmake-mode.el
+ Auxiliary/cmake.m4
+ Auxiliary/vim/indent/*
+ Auxiliary/vim/syntax/*
+ CMakeCPack.cmake
+ CMakeCPackOptions.cmake.in
+ CMakeLists.txt
+ CONTRIBUTORS.rst
+ CTestCustom.cmake.in
+ CompileFlags.cmake
+ Help/command/*
+ Help/cpack_gen/*
+ Help/diagnostic/*
+ Help/envvar/*
+ Help/generator/*
+ Help/guide/ide-integration/*
+ Help/guide/importing-exporting/Downstream/*
+ Help/guide/importing-exporting/DownstreamComponents/*
+ Help/guide/importing-exporting/Importing/*
+ Help/guide/importing-exporting/MathFunctions/*
+ Help/guide/importing-exporting/MathFunctionsComponents/CMakeLists.txt
+ Help/guide/importing-exporting/MathFunctionsComponents/Config.cmake.in
+ Help/guide/importing-exporting/MathFunctionsComponents/SquareRoot/CMakeLists.txt
+ Help/guide/importing-exporting/index.rst
+ Help/guide/tutorial/A?Basic?Starting?Point.rst
+ Help/guide/tutorial/Adding?Export?Configuration.rst
+ Help/guide/tutorial/Adding?Generator?Expressions.rst
+ Help/guide/tutorial/Adding?Support?for?a?Testing?Dashboard.rst
+ Help/guide/tutorial/Adding?System?Introspection.rst
+ Help/guide/tutorial/Adding?Usage?Requirements?for?a?Library.rst
+ Help/guide/tutorial/Adding?a?Custom?Command?and?Generated?File.rst
+ Help/guide/tutorial/Adding?a?Library.rst
+ Help/guide/tutorial/Before?You?Begin.rst
+ Help/guide/tutorial/CMake?Language?Fundamentals.rst
+ Help/guide/tutorial/Complete/SimpleTest/CMakeLists.txt
+ Help/guide/tutorial/Complete/TutorialProject/MathFunctions/CMakeLists.txt
+ Help/guide/tutorial/Configuration?and?Cache?Variables.rst
+ Help/guide/tutorial/Custom?Commands?and?Generated?Files.rst
+ Help/guide/tutorial/Finding?Dependencies.rst
+ Help/guide/tutorial/Getting?Started?with?CMake.rst
+ Help/guide/tutorial/In-Depth?CMake?Library?Concepts.rst
+ Help/guide/tutorial/In-Depth?CMake?Target?Commands.rst
+ Help/guide/tutorial/In-Depth?System?Introspection.rst
+ Help/guide/tutorial/Installation?Commands?and?Concepts.rst
+ Help/guide/tutorial/Installing?and?Testing.rst
+ Help/guide/tutorial/Miscellaneous?Features.rst
+ Help/guide/tutorial/Packaging?Debug?and?Release.rst
+ Help/guide/tutorial/Packaging?an?Installer.rst
+ Help/guide/tutorial/Selecting?Static?or?Shared?Libraries.rst
+ Help/guide/tutorial/Step10/TutorialProject/CMakeLists.txt
+ Help/guide/tutorial/Step10/TutorialProject/cmake/*
+ Help/guide/tutorial/Step11/SimpleTest/CMakeLists.txt
+ Help/guide/tutorial/Step11/SimpleTest/cmake/SimpleTestConfig.cmake
+ Help/guide/tutorial/Step11/TutorialProject/CMakePresets.json
+ Help/guide/tutorial/Step11/TutorialProject/Tests/*
+ Help/guide/tutorial/Step11/TutorialProject/Tutorial/*
+ Help/guide/tutorial/Step3/CMakeLists.txt
+ Help/guide/tutorial/Step3/MathFunctions/CMakeLists.txt
+ Help/guide/tutorial/Step3/Tutorial/*
+ Help/guide/tutorial/Step4/CMakeLists.txt
+ Help/guide/tutorial/Step4/MathFunctions/MathFunctions.cxx
+ Help/guide/tutorial/Step4/Tutorial/Tutorial.cxx
+ Help/guide/tutorial/Step5/CMakeLists.txt
+ Help/guide/tutorial/Step5/MathFunctions/CMakeLists.txt
+ Help/guide/tutorial/Step5/MathFunctions/MathFunctions.cxx
+ Help/guide/tutorial/Step5/Tutorial/CMakeLists.txt
+ Help/guide/tutorial/Step6/MathFunctions/CMakeLists.txt
+ Help/guide/tutorial/Step6/MathFunctions/MathFunctions.cxx
+ Help/guide/tutorial/Step6/MathFunctions/MathFunctions.h
+ Help/guide/tutorial/Step6/MathFunctions/MathLogger/CMakeLists.txt
+ Help/guide/tutorial/Step6/Tutorial/Tutorial.cxx
+ Help/guide/tutorial/Step7/CMakeLists.txt
+ Help/guide/tutorial/Step7/MathFunctions/CMakeLists.txt
+ Help/guide/tutorial/Step7/MathFunctions/MathFunctions.cxx
+ Help/guide/tutorial/Step8/MathFunctions/CMakeLists.txt
+ Help/guide/tutorial/Step8/MathFunctions/MakeTable/CMakeLists.txt
+ Help/guide/tutorial/Step8/MathFunctions/MathFunctions.cxx
+ Help/guide/tutorial/Step9/CMakeLists.txt
+ Help/guide/tutorial/Step9/Tests/CMakeLists.txt
+ Help/guide/tutorial/Testing?and?CTest.rst
+ Help/guide/tutorial/include/*
+ Help/guide/tutorial/index.rst
+ Help/guide/user-interaction/index.rst
+ Help/guide/using-dependencies/*
+ Help/include/*
+ Help/index.rst
+ Help/manual/*
+ Help/module/*
+ Help/policy/*
+ Help/prop_cache/*
+ Help/prop_dir/*
+ Help/prop_fs/*
+ Help/prop_gbl/*
+ Help/prop_inst/*
+ Help/prop_rule/*
+ Help/prop_sf/*
+ Help/prop_test/*
+ Help/prop_tgt/*
+ Help/release/*
+ Help/variable/*
+ LICENSE.rst
+ Modules/*
+ Source/CMakeCopyright.cmake
+ Source/CMakeInstallDestinations.cmake
+ Source/CMakeLists.txt
+ Source/CMakeSourceDir.txt.in
+ Source/CMakeVersion.cmake
+ Source/CPack/IFW/*
+ Source/CPack/cmCPackAPKGenerator.cxx
+ Source/CPack/cmCPackAPKGenerator.h
+ Source/CPack/cmCPackArchiveGenerator.cxx
+ Source/CPack/cmCPackArchiveGenerator.h
+ Source/CPack/cmCPackBundleGenerator.cxx
+ Source/CPack/cmCPackBundleGenerator.h
+ Source/CPack/cmCPackComponentGroup.cxx
+ Source/CPack/cmCPackComponentGroup.h
+ Source/CPack/cmCPackConfigure.h.in
+ Source/CPack/cmCPackDebGenerator.cxx
+ Source/CPack/cmCPackDebGenerator.h
+ Source/CPack/cmCPackDragNDropGenerator.cxx
+ Source/CPack/cmCPackDragNDropGenerator.h
+ Source/CPack/cmCPackExternalGenerator.cxx
+ Source/CPack/cmCPackExternalGenerator.h
+ Source/CPack/cmCPackGenerator.cxx
+ Source/CPack/cmCPackGenerator.h
+ Source/CPack/cmCPackGeneratorFactory.cxx
+ Source/CPack/cmCPackGeneratorFactory.h
+ Source/CPack/cmCPackInnoSetupGenerator.cxx
+ Source/CPack/cmCPackInnoSetupGenerator.h
+ Source/CPack/cmCPackLog.cxx
+ Source/CPack/cmCPackLog.h
+ Source/CPack/cmCPackNSISGenerator.cxx
+ Source/CPack/cmCPackNSISGenerator.h
+ Source/CPack/cmCPackNuGetGenerator.cxx
+ Source/CPack/cmCPackNuGetGenerator.h
+ Source/CPack/cmCPackPKGGenerator.cxx
+ Source/CPack/cmCPackPKGGenerator.h
+ Source/CPack/cmCPackProductBuildGenerator.cxx
+ Source/CPack/cmCPackProductBuildGenerator.h
+ Source/CPack/cmCPackRPMGenerator.cxx
+ Source/CPack/cmCPackRPMGenerator.h
+ Source/CPack/cmCPackSTGZGenerator.cxx
+ Source/CPack/cmCPackSTGZGenerator.h
+ Source/CPack/cpack.cxx
+ Source/CTest/*
+ Source/Checks/cm_c11_thread_local.cmake
+ Source/Checks/cm_cxx17_check.cmake
+ Source/Checks/cm_cxx17_check.cpp
+ Source/Checks/cm_cxx_features.cmake
+ Source/Checks/cm_cxx_filesystem.cxx
+ Source/Checks/cm_cxx_make_unique.cxx
+ Source/Checks/cm_message_checks_compat.cmake
+ Source/LexerParser/*
+ Source/Modules/CMakeBuildUtilities.cmake
+ Source/Modules/OverrideC.cmake
+ Source/Modules/OverrideCXX.cmake
+ Source/QtIFW/CMake.DeveloperReference.HTML.qs.in
+ Source/QtIFW/CMake.Dialogs.QtGUI.qs.in
+ Source/QtIFW/CMake.Documentation.SphinxHTML.qs.in
+ Source/QtIFW/installscript.qs.in
+ Source/bindexplib.cxx
+ Source/bindexplib.h
+ Source/cmAddCompileDefinitionsCommand.cxx
+ Source/cmAddCompileDefinitionsCommand.h
+ Source/cmAddCompileOptionsCommand.cxx
+ Source/cmAddCompileOptionsCommand.h
+ Source/cmAddCustomCommandCommand.cxx
+ Source/cmAddCustomCommandCommand.h
+ Source/cmAddCustomRuleCommand.cxx
+ Source/cmAddCustomRuleCommand.h
+ Source/cmAddCustomTargetCommand.cxx
+ Source/cmAddCustomTargetCommand.h
+ Source/cmAddDefinitionsCommand.cxx
+ Source/cmAddDefinitionsCommand.h
+ Source/cmAddDependenciesCommand.cxx
+ Source/cmAddDependenciesCommand.h
+ Source/cmAddExecutableCommand.cxx
+ Source/cmAddExecutableCommand.h
+ Source/cmAddLibraryCommand.cxx
+ Source/cmAddLibraryCommand.h
+ Source/cmAddLinkOptionsCommand.cxx
+ Source/cmAddLinkOptionsCommand.h
+ Source/cmAddSubDirectoryCommand.cxx
+ Source/cmAddSubDirectoryCommand.h
+ Source/cmAddTestCommand.cxx
+ Source/cmAddTestCommand.h
+ Source/cmAffinity.cxx
+ Source/cmAffinity.h
+ Source/cmAlgorithms.h
+ Source/cmArchiveWrite.cxx
+ Source/cmArchiveWrite.h
+ Source/cmArgumentParser.cxx
+ Source/cmArgumentParser.h
+ Source/cmArgumentParserTypes.h
+ Source/cmAuxSourceDirectoryCommand.cxx
+ Source/cmAuxSourceDirectoryCommand.h
+ Source/cmBase32.cxx
+ Source/cmBase32.h
+ Source/cmBinUtilsLinker.cxx
+ Source/cmBinUtilsLinker.h
+ Source/cmBinUtilsLinuxELFGetRuntimeDependenciesTool.cxx
+ Source/cmBinUtilsLinuxELFGetRuntimeDependenciesTool.h
+ Source/cmBinUtilsLinuxELFLinker.cxx
+ Source/cmBinUtilsLinuxELFLinker.h
+ Source/cmBinUtilsLinuxELFObjdumpGetRuntimeDependenciesTool.cxx
+ Source/cmBinUtilsLinuxELFObjdumpGetRuntimeDependenciesTool.h
+ Source/cmBinUtilsMacOSMachOGetRuntimeDependenciesTool.cxx
+ Source/cmBinUtilsMacOSMachOGetRuntimeDependenciesTool.h
+ Source/cmBinUtilsMacOSMachOLinker.cxx
+ Source/cmBinUtilsMacOSMachOLinker.h
+ Source/cmBinUtilsMacOSMachOOToolGetRuntimeDependenciesTool.cxx
+ Source/cmBinUtilsMacOSMachOOToolGetRuntimeDependenciesTool.h
+ Source/cmBinUtilsWindowsPEDumpbinGetRuntimeDependenciesTool.cxx
+ Source/cmBinUtilsWindowsPEDumpbinGetRuntimeDependenciesTool.h
+ Source/cmBinUtilsWindowsPEGetRuntimeDependenciesTool.cxx
+ Source/cmBinUtilsWindowsPEGetRuntimeDependenciesTool.h
+ Source/cmBinUtilsWindowsPELinker.cxx
+ Source/cmBinUtilsWindowsPELinker.h
+ Source/cmBinUtilsWindowsPEObjdumpGetRuntimeDependenciesTool.cxx
+ Source/cmBinUtilsWindowsPEObjdumpGetRuntimeDependenciesTool.h
+ Source/cmBlockCommand.cxx
+ Source/cmBlockCommand.h
+ Source/cmBreakCommand.cxx
+ Source/cmBreakCommand.h
+ Source/cmBuildArgs.h
+ Source/cmBuildCommand.cxx
+ Source/cmBuildCommand.h
+ Source/cmBuildDatabase.cxx
+ Source/cmBuildDatabase.h
+ Source/cmBuildOptions.h
+ Source/cmBuildSbomBuilder.cxx
+ Source/cmBuildSbomBuilder.h
+ Source/cmBuildSbomGenerator.cxx
+ Source/cmBuildSbomGenerator.h
+ Source/cmCLocaleEnvironmentScope.cxx
+ Source/cmCLocaleEnvironmentScope.h
+ Source/cmCMakeDiagnosticCommand.cxx
+ Source/cmCMakeDiagnosticCommand.h
+ Source/cmCMakeHostSystemInformationCommand.cxx
+ Source/cmCMakeHostSystemInformationCommand.h
+ Source/cmCMakeLanguageCommand.cxx
+ Source/cmCMakeLanguageCommand.h
+ Source/cmCMakeMinimumRequired.cxx
+ Source/cmCMakeMinimumRequired.h
+ Source/cmCMakePath.cxx
+ Source/cmCMakePath.h
+ Source/cmCMakePathCommand.cxx
+ Source/cmCMakePathCommand.h
+ Source/cmCMakePkgConfigCommand.cxx
+ Source/cmCMakePkgConfigCommand.h
+ Source/cmCMakePolicyCommand.cxx
+ Source/cmCMakePolicyCommand.h
+ Source/cmCMakePresetsArgs.h
+ Source/cmCMakePresetsErrors.cxx
+ Source/cmCMakePresetsErrors.h
+ Source/cmCMakePresetsGraph.cxx
+ Source/cmCMakePresetsGraph.h
+ Source/cmCMakePresetsGraphInternal.h
+ Source/cmCMakePresetsGraphReadJSON.cxx
+ Source/cmCMakePresetsGraphReadJSONBuildPresets.cxx
+ Source/cmCMakePresetsGraphReadJSONConfigurePresets.cxx
+ Source/cmCMakePresetsGraphReadJSONPackagePresets.cxx
+ Source/cmCMakePresetsGraphReadJSONTestPresets.cxx
+ Source/cmCMakePresetsGraphReadJSONWorkflowPresets.cxx
+ Source/cmCMakePresetsGraphResolve.cxx
+ Source/cmCMakeSarifLogger.cxx
+ Source/cmCMakeSarifLogger.h
+ Source/cmCMakeString.cxx
+ Source/cmCMakeString.hxx
+ Source/cmCPackPropertiesGenerator.cxx
+ Source/cmCPackPropertiesGenerator.h
+ Source/cmCTest.cxx
+ Source/cmCTest.h
+ Source/cmCacheDocumentationTable.cxx
+ Source/cmCacheDocumentationTable.h
+ Source/cmCacheManager.cxx
+ Source/cmCacheManager.h
+ Source/cmCachePatternTable.cxx
+ Source/cmCachePatternTable.h
+ Source/cmCommandLineArgument.h
+ Source/cmCommands.cxx
+ Source/cmCommands.h
+ Source/cmCommonTargetGenerator.cxx
+ Source/cmCommonTargetGenerator.h
+ Source/cmComputeComponentGraph.cxx
+ Source/cmComputeComponentGraph.h
+ Source/cmComputeLinkDepends.cxx
+ Source/cmComputeLinkDepends.h
+ Source/cmComputeLinkInformation.cxx
+ Source/cmComputeLinkInformation.h
+ Source/cmComputeTargetDepends.cxx
+ Source/cmComputeTargetDepends.h
+ Source/cmConditionEvaluator.cxx
+ Source/cmConditionEvaluator.h
+ Source/cmConfigure.cmake.h.in
+ Source/cmConfigureFileCommand.cxx
+ Source/cmConfigureFileCommand.h
+ Source/cmConfigureLog.cxx
+ Source/cmConfigureLog.h
+ Source/cmConstStack.h
+ Source/cmConstStack.tcc
+ Source/cmContinueCommand.cxx
+ Source/cmContinueCommand.h
+ Source/cmCoreTryCompile.cxx
+ Source/cmCoreTryCompile.h
+ Source/cmCreateTestSourceList.cxx
+ Source/cmCreateTestSourceList.h
+ Source/cmCryptoHash.cxx
+ Source/cmCryptoHash.h
+ Source/cmCurl.cxx
+ Source/cmCurl.h
+ Source/cmCustomCommand.cxx
+ Source/cmCustomCommand.h
+ Source/cmCustomCommandGenerator.cxx
+ Source/cmCustomCommandGenerator.h
+ Source/cmCustomCommandLines.cxx
+ Source/cmCustomCommandLines.h
+ Source/cmCustomCommandTypes.h
+ Source/cmCustomRule.cxx
+ Source/cmCxxModuleMapper.cxx
+ Source/cmCxxModuleMapper.h
+ Source/cmCxxModuleMetadata.cxx
+ Source/cmCxxModuleMetadata.h
+ Source/cmCxxModuleUsageEffects.cxx
+ Source/cmCxxModuleUsageEffects.h
+ Source/cmDebuggerAdapter.cxx
+ Source/cmDebuggerAdapter.h
+ Source/cmDebuggerBreakpointManager.cxx
+ Source/cmDebuggerBreakpointManager.h
+ Source/cmDebuggerExceptionManager.cxx
+ Source/cmDebuggerExceptionManager.h
+ Source/cmDebuggerPosixPipeConnection.cxx
+ Source/cmDebuggerPosixPipeConnection.h
+ Source/cmDebuggerProtocol.cxx
+ Source/cmDebuggerProtocol.h
+ Source/cmDebuggerSourceBreakpoint.cxx
+ Source/cmDebuggerSourceBreakpoint.h
+ Source/cmDebuggerStackFrame.cxx
+ Source/cmDebuggerStackFrame.h
+ Source/cmDebuggerThread.cxx
+ Source/cmDebuggerThread.h
+ Source/cmDebuggerThreadManager.cxx
+ Source/cmDebuggerThreadManager.h
+ Source/cmDebuggerVariables.cxx
+ Source/cmDebuggerVariables.h
+ Source/cmDebuggerVariablesHelper.cxx
+ Source/cmDebuggerVariablesHelper.h
+ Source/cmDebuggerVariablesManager.cxx
+ Source/cmDebuggerVariablesManager.h
+ Source/cmDefinePropertyCommand.cxx
+ Source/cmDefinePropertyCommand.h
+ Source/cmDefinitions.cxx
+ Source/cmDefinitions.h
+ Source/cmDependencyProvider.h
+ Source/cmDepends.cxx
+ Source/cmDepends.h
+ Source/cmDependsC.cxx
+ Source/cmDependsC.h
+ Source/cmDependsCompiler.cxx
+ Source/cmDependsCompiler.h
+ Source/cmDependsFortran.cxx
+ Source/cmDependsFortran.h
+ Source/cmDependsJava.cxx
+ Source/cmDependsJava.h
+ Source/cmDependsJavaParserHelper.cxx
+ Source/cmDependsJavaParserHelper.h
+ Source/cmDiagnosticContext.cxx
+ Source/cmDiagnosticContext.h
+ Source/cmDiagnostics.cxx
+ Source/cmDiagnostics.h
+ Source/cmDirectoryPropertyHelper.cxx
+ Source/cmDirectoryPropertyHelper.h
+ Source/cmDiscoverTestsCommand.cxx
+ Source/cmDiscoverTestsCommand.h
+ Source/cmDocumentation.cxx
+ Source/cmDocumentation.h
+ Source/cmDocumentationEntry.h
+ Source/cmDocumentationFormatter.cxx
+ Source/cmDocumentationFormatter.h
+ Source/cmDocumentationSection.h
+ Source/cmDuration.cxx
+ Source/cmDuration.h
+ Source/cmDyndepCollation.cxx
+ Source/cmDyndepCollation.h
+ Source/cmELF.cxx
+ Source/cmELF.h
+ Source/cmEnableLanguageCommand.cxx
+ Source/cmEnableLanguageCommand.h
+ Source/cmEnableTestingCommand.cxx
+ Source/cmEnableTestingCommand.h
+ Source/cmEnvironment.cxx
+ Source/cmEnvironment.h
+ Source/cmEvaluatedTargetProperty.cxx
+ Source/cmEvaluatedTargetProperty.h
+ Source/cmExecProgramCommand.cxx
+ Source/cmExecProgramCommand.h
+ Source/cmExecuteProcessCommand.cxx
+ Source/cmExecuteProcessCommand.h
+ Source/cmExecutionStatus.h
+ Source/cmExpandedCommandArgument.cxx
+ Source/cmExpandedCommandArgument.h
+ Source/cmExperimental.cxx
+ Source/cmExperimental.h
+ Source/cmExportAndroidMKGenerator.cxx
+ Source/cmExportAndroidMKGenerator.h
+ Source/cmExportBuildAndroidMKGenerator.cxx
+ Source/cmExportBuildAndroidMKGenerator.h
+ Source/cmExportBuildCMakeConfigGenerator.cxx
+ Source/cmExportBuildCMakeConfigGenerator.h
+ Source/cmExportBuildFileGenerator.cxx
+ Source/cmExportBuildFileGenerator.h
+ Source/cmExportBuildPackageInfoGenerator.cxx
+ Source/cmExportBuildPackageInfoGenerator.h
+ Source/cmExportCMakeConfigGenerator.cxx
+ Source/cmExportCMakeConfigGenerator.h
+ Source/cmExportCommand.cxx
+ Source/cmExportCommand.h
+ Source/cmExportFileGenerator.cxx
+ Source/cmExportFileGenerator.h
+ Source/cmExportInstallAndroidMKGenerator.cxx
+ Source/cmExportInstallAndroidMKGenerator.h
+ Source/cmExportInstallCMakeConfigGenerator.cxx
+ Source/cmExportInstallCMakeConfigGenerator.h
+ Source/cmExportInstallFileGenerator.cxx
+ Source/cmExportInstallFileGenerator.h
+ Source/cmExportInstallPackageInfoGenerator.cxx
+ Source/cmExportInstallPackageInfoGenerator.h
+ Source/cmExportPackageInfoGenerator.cxx
+ Source/cmExportPackageInfoGenerator.h
+ Source/cmExportSet.cxx
+ Source/cmExportSet.h
+ Source/cmExportTryCompileFileGenerator.cxx
+ Source/cmExportTryCompileFileGenerator.h
+ Source/cmExprParserHelper.cxx
+ Source/cmExprParserHelper.h
+ Source/cmExternalMakefileProjectGenerator.cxx
+ Source/cmExternalMakefileProjectGenerator.h
+ Source/cmExtraCodeBlocksGenerator.cxx
+ Source/cmExtraCodeBlocksGenerator.h
+ Source/cmExtraCodeLiteGenerator.cxx
+ Source/cmExtraCodeLiteGenerator.h
+ Source/cmExtraEclipseCDT4Generator.cxx
+ Source/cmExtraEclipseCDT4Generator.h
+ Source/cmExtraKateGenerator.cxx
+ Source/cmExtraKateGenerator.h
+ Source/cmExtraSublimeTextGenerator.cxx
+ Source/cmExtraSublimeTextGenerator.h
+ Source/cmFLTKWrapUICommand.cxx
+ Source/cmFLTKWrapUICommand.h
+ Source/cmFSPermissions.cxx
+ Source/cmFSPermissions.h
+ Source/cmFastbuildLinkLineComputer.cxx
+ Source/cmFastbuildLinkLineComputer.h
+ Source/cmFastbuildNormalTargetGenerator.cxx
+ Source/cmFastbuildNormalTargetGenerator.h
+ Source/cmFastbuildTargetGenerator.cxx
+ Source/cmFastbuildTargetGenerator.h
+ Source/cmFastbuildUtilityTargetGenerator.cxx
+ Source/cmFastbuildUtilityTargetGenerator.h
+ Source/cmFileAPI.cxx
+ Source/cmFileAPI.h
+ Source/cmFileAPICMakeFiles.cxx
+ Source/cmFileAPICMakeFiles.h
+ Source/cmFileAPICache.cxx
+ Source/cmFileAPICache.h
+ Source/cmFileAPICodemodel.cxx
+ Source/cmFileAPICodemodel.h
+ Source/cmFileAPICommand.cxx
+ Source/cmFileAPICommand.h
+ Source/cmFileAPIConfigureLog.cxx
+ Source/cmFileAPIConfigureLog.h
+ Source/cmFileAPIToolchains.cxx
+ Source/cmFileAPIToolchains.h
+ Source/cmFileCommand.cxx
+ Source/cmFileCommand.h
+ Source/cmFileCommand_ReadMacho.cxx
+ Source/cmFileCommand_ReadMacho.h
+ Source/cmFileCopier.cxx
+ Source/cmFileCopier.h
+ Source/cmFileInstaller.cxx
+ Source/cmFileInstaller.h
+ Source/cmFileLock.cxx
+ Source/cmFileLock.h
+ Source/cmFileLockPool.cxx
+ Source/cmFileLockPool.h
+ Source/cmFileLockResult.cxx
+ Source/cmFileLockResult.h
+ Source/cmFileLockUnix.cxx
+ Source/cmFilePathChecksum.cxx
+ Source/cmFilePathChecksum.h
+ Source/cmFileSet.cxx
+ Source/cmFileSet.h
+ Source/cmFileSetMetadata.cxx
+ Source/cmFileSetMetadata.h
+ Source/cmFileTime.cxx
+ Source/cmFileTime.h
+ Source/cmFileTimeCache.cxx
+ Source/cmFileTimeCache.h
+ Source/cmFileTimes.cxx
+ Source/cmFileTimes.h
+ Source/cmFindBase.cxx
+ Source/cmFindBase.h
+ Source/cmFindCommon.cxx
+ Source/cmFindCommon.h
+ Source/cmFindFileCommand.cxx
+ Source/cmFindFileCommand.h
+ Source/cmFindLibraryCommand.cxx
+ Source/cmFindLibraryCommand.h
+ Source/cmFindPackageCommand.cxx
+ Source/cmFindPackageCommand.h
+ Source/cmFindPackageStack.cxx
+ Source/cmFindPackageStack.h
+ Source/cmFindPathCommand.cxx
+ Source/cmFindPathCommand.h
+ Source/cmFindProgramCommand.cxx
+ Source/cmFindProgramCommand.h
+ Source/cmForEachCommand.cxx
+ Source/cmForEachCommand.h
+ Source/cmFortranParser.h
+ Source/cmFortranParserImpl.cxx
+ Source/cmFunctionBlocker.cxx
+ Source/cmFunctionBlocker.h
+ Source/cmFunctionCommand.cxx
+ Source/cmFunctionCommand.h
+ Source/cmGccDepfileLexerHelper.cxx
+ Source/cmGccDepfileLexerHelper.h
+ Source/cmGccDepfileReader.cxx
+ Source/cmGccDepfileReader.h
+ Source/cmGccDepfileReaderTypes.h
+ Source/cmGenExContext.cxx
+ Source/cmGenExContext.h
+ Source/cmGenExEvaluation.cxx
+ Source/cmGenExEvaluation.h
+ Source/cmGeneratedFileStream.cxx
+ Source/cmGeneratedFileStream.h
+ Source/cmGeneratorExpression.cxx
+ Source/cmGeneratorExpression.h
+ Source/cmGeneratorExpressionDAGChecker.cxx
+ Source/cmGeneratorExpressionDAGChecker.h
+ Source/cmGeneratorExpressionEvaluationFile.cxx
+ Source/cmGeneratorExpressionEvaluationFile.h
+ Source/cmGeneratorExpressionEvaluator.cxx
+ Source/cmGeneratorExpressionEvaluator.h
+ Source/cmGeneratorExpressionLexer.cxx
+ Source/cmGeneratorExpressionLexer.h
+ Source/cmGeneratorExpressionNode.cxx
+ Source/cmGeneratorExpressionNode.h
+ Source/cmGeneratorExpressionParser.cxx
+ Source/cmGeneratorExpressionParser.h
+ Source/cmGeneratorFileSet.cxx
+ Source/cmGeneratorFileSet.h
+ Source/cmGeneratorFileSets.cxx
+ Source/cmGeneratorFileSets.h
+ Source/cmGeneratorOptions.h
+ Source/cmGeneratorRule.cxx
+ Source/cmGeneratorRule.h
+ Source/cmGeneratorTarget.cxx
+ Source/cmGeneratorTarget.h
+ Source/cmGeneratorTarget_CompatibleInterface.cxx
+ Source/cmGeneratorTarget_HeaderSetVerification.cxx
+ Source/cmGeneratorTarget_IncludeDirectories.cxx
+ Source/cmGeneratorTarget_Link.cxx
+ Source/cmGeneratorTarget_LinkDirectories.cxx
+ Source/cmGeneratorTarget_Options.cxx
+ Source/cmGeneratorTarget_Sources.cxx
+ Source/cmGeneratorTarget_TransitiveProperty.cxx
+ Source/cmGeneratorTarget_Wrappers.cxx
+ Source/cmGetCMakePropertyCommand.cxx
+ Source/cmGetCMakePropertyCommand.h
+ Source/cmGetDirectoryPropertyCommand.cxx
+ Source/cmGetDirectoryPropertyCommand.h
+ Source/cmGetFilenameComponentCommand.cxx
+ Source/cmGetFilenameComponentCommand.h
+ Source/cmGetPipes.cxx
+ Source/cmGetPipes.h
+ Source/cmGetPropertyCommand.cxx
+ Source/cmGetPropertyCommand.h
+ Source/cmGetSourceFilePropertyCommand.cxx
+ Source/cmGetSourceFilePropertyCommand.h
+ Source/cmGetTargetPropertyCommand.cxx
+ Source/cmGetTargetPropertyCommand.h
+ Source/cmGetTestPropertyCommand.cxx
+ Source/cmGetTestPropertyCommand.h
+ Source/cmGlobCacheEntry.h
+ Source/cmGlobVerificationManager.cxx
+ Source/cmGlobVerificationManager.h
+ Source/cmGlobalCommonGenerator.cxx
+ Source/cmGlobalCommonGenerator.h
+ Source/cmGlobalFastbuildGenerator.cxx
+ Source/cmGlobalFastbuildGenerator.h
+ Source/cmGlobalGenerator.cxx
+ Source/cmGlobalGenerator.h
+ Source/cmGlobalGeneratorFactory.h
+ Source/cmGlobalNinjaGenerator.cxx
+ Source/cmGlobalNinjaGenerator.h
+ Source/cmGlobalUnixMakefileGenerator3.cxx
+ Source/cmGlobalUnixMakefileGenerator3.h
+ Source/cmGlobalWatcomWMakeGenerator.cxx
+ Source/cmGlobalWatcomWMakeGenerator.h
+ Source/cmGraphAdjacencyList.h
+ Source/cmGraphVizWriter.cxx
+ Source/cmGraphVizWriter.h
+ Source/cmHexFileConverter.cxx
+ Source/cmHexFileConverter.h
+ Source/cmIfCommand.cxx
+ Source/cmIfCommand.h
+ Source/cmImportedCxxModuleInfo.cxx
+ Source/cmImportedCxxModuleInfo.h
+ Source/cmIncludeCommand.cxx
+ Source/cmIncludeCommand.h
+ Source/cmIncludeDirectoryCommand.cxx
+ Source/cmIncludeDirectoryCommand.h
+ Source/cmIncludeExternalMSProjectCommand.cxx
+ Source/cmIncludeExternalMSProjectCommand.h
+ Source/cmIncludeGuardCommand.cxx
+ Source/cmIncludeGuardCommand.h
+ Source/cmIncludeRegularExpressionCommand.cxx
+ Source/cmIncludeRegularExpressionCommand.h
+ Source/cmInstallAndroidMKExportGenerator.cxx
+ Source/cmInstallAndroidMKExportGenerator.h
+ Source/cmInstallCMakeConfigExportGenerator.cxx
+ Source/cmInstallCMakeConfigExportGenerator.h
+ Source/cmInstallCommand.cxx
+ Source/cmInstallCommand.h
+ Source/cmInstallCommandArguments.cxx
+ Source/cmInstallCommandArguments.h
+ Source/cmInstallCxxModuleBmiGenerator.cxx
+ Source/cmInstallCxxModuleBmiGenerator.h
+ Source/cmInstallDirectoryGenerator.cxx
+ Source/cmInstallDirectoryGenerator.h
+ Source/cmInstallDirs.cxx
+ Source/cmInstallDirs.h
+ Source/cmInstallExportGenerator.cxx
+ Source/cmInstallExportGenerator.h
+ Source/cmInstallFileSetGenerator.cxx
+ Source/cmInstallFileSetGenerator.h
+ Source/cmInstallFilesCommand.cxx
+ Source/cmInstallFilesCommand.h
+ Source/cmInstallFilesGenerator.cxx
+ Source/cmInstallFilesGenerator.h
+ Source/cmInstallGenerator.cxx
+ Source/cmInstallGenerator.h
+ Source/cmInstallGetRuntimeDependenciesGenerator.cxx
+ Source/cmInstallGetRuntimeDependenciesGenerator.h
+ Source/cmInstallImportedRuntimeArtifactsGenerator.cxx
+ Source/cmInstallImportedRuntimeArtifactsGenerator.h
+ Source/cmInstallMode.h
+ Source/cmInstallPackageInfoExportGenerator.cxx
+ Source/cmInstallPackageInfoExportGenerator.h
+ Source/cmInstallProgramsCommand.cxx
+ Source/cmInstallProgramsCommand.h
+ Source/cmInstallRuntimeDependencySet.cxx
+ Source/cmInstallRuntimeDependencySet.h
+ Source/cmInstallRuntimeDependencySetGenerator.cxx
+ Source/cmInstallRuntimeDependencySetGenerator.h
+ Source/cmInstallSbomBuilder.cxx
+ Source/cmInstallSbomBuilder.h
+ Source/cmInstallSbomGenerator.cxx
+ Source/cmInstallSbomGenerator.h
+ Source/cmInstallScriptGenerator.cxx
+ Source/cmInstallScriptGenerator.h
+ Source/cmInstallScriptHandler.cxx
+ Source/cmInstallScriptHandler.h
+ Source/cmInstallSubdirectoryGenerator.cxx
+ Source/cmInstallSubdirectoryGenerator.h
+ Source/cmInstallTargetGenerator.cxx
+ Source/cmInstallTargetGenerator.h
+ Source/cmInstallTargetsCommand.cxx
+ Source/cmInstallTargetsCommand.h
+ Source/cmInstallType.h
+ Source/cmInstalledFile.cxx
+ Source/cmInstalledFile.h
+ Source/cmInstrumentation.cxx
+ Source/cmInstrumentation.h
+ Source/cmInstrumentationCommand.cxx
+ Source/cmInstrumentationCommand.h
+ Source/cmInstrumentationInterrupt.cxx
+ Source/cmInstrumentationInterrupt.h
+ Source/cmInstrumentationQuery.cxx
+ Source/cmInstrumentationQuery.h
+ Source/cmJSONHelpers.cxx
+ Source/cmJSONHelpers.h
+ Source/cmJSONState.cxx
+ Source/cmJSONState.h
+ Source/cmLDConfigLDConfigTool.cxx
+ Source/cmLDConfigLDConfigTool.h
+ Source/cmLDConfigTool.cxx
+ Source/cmLDConfigTool.h
+ Source/cmLinkDirectoriesCommand.cxx
+ Source/cmLinkDirectoriesCommand.h
+ Source/cmLinkItem.cxx
+ Source/cmLinkItem.h
+ Source/cmLinkItemGraphVisitor.cxx
+ Source/cmLinkItemGraphVisitor.h
+ Source/cmLinkLibrariesCommand.cxx
+ Source/cmLinkLibrariesCommand.h
+ Source/cmLinkLineComputer.cxx
+ Source/cmLinkLineComputer.h
+ Source/cmLinkLineDeviceComputer.cxx
+ Source/cmLinkLineDeviceComputer.h
+ Source/cmLinkedTree.h
+ Source/cmList.cxx
+ Source/cmList.h
+ Source/cmListCommand.cxx
+ Source/cmListCommand.h
+ Source/cmListFileCache.cxx
+ Source/cmListFileCache.h
+ Source/cmListFileLexer.h
+ Source/cmLoadCacheCommand.cxx
+ Source/cmLoadCacheCommand.h
+ Source/cmLocalCommonGenerator.cxx
+ Source/cmLocalCommonGenerator.h
+ Source/cmLocalFastbuildGenerator.cxx
+ Source/cmLocalFastbuildGenerator.h
+ Source/cmLocalGenerator.cxx
+ Source/cmLocalGenerator.h
+ Source/cmLocalNinjaGenerator.cxx
+ Source/cmLocalNinjaGenerator.h
+ Source/cmLocalUnixMakefileGenerator3.cxx
+ Source/cmLocalUnixMakefileGenerator3.h
+ Source/cmMSVC60LinkLineComputer.cxx
+ Source/cmMSVC60LinkLineComputer.h
+ Source/cmMachO.cxx
+ Source/cmMachO.h
+ Source/cmMacroCommand.cxx
+ Source/cmMacroCommand.h
+ Source/cmMakeDirectoryCommand.cxx
+ Source/cmMakeDirectoryCommand.h
+ Source/cmMakefile.cxx
+ Source/cmMakefile.h
+ Source/cmMakefileExecutableTargetGenerator.cxx
+ Source/cmMakefileExecutableTargetGenerator.h
+ Source/cmMakefileLibraryTargetGenerator.cxx
+ Source/cmMakefileLibraryTargetGenerator.h
+ Source/cmMakefileProfilingData.cxx
+ Source/cmMakefileProfilingData.h
+ Source/cmMakefileTargetGenerator.cxx
+ Source/cmMakefileTargetGenerator.h
+ Source/cmMakefileUtilityTargetGenerator.cxx
+ Source/cmMakefileUtilityTargetGenerator.h
+ Source/cmMarkAsAdvancedCommand.cxx
+ Source/cmMarkAsAdvancedCommand.h
+ Source/cmMathCommand.cxx
+ Source/cmMathCommand.h
+ Source/cmMessageCommand.cxx
+ Source/cmMessageCommand.h
+ Source/cmMessageMetadata.h
+ Source/cmMessageType.h
+ Source/cmMessenger.cxx
+ Source/cmMessenger.h
+ Source/cmNewLineStyle.cxx
+ Source/cmNewLineStyle.h
+ Source/cmNinjaLinkLineComputer.cxx
+ Source/cmNinjaLinkLineComputer.h
+ Source/cmNinjaLinkLineDeviceComputer.cxx
+ Source/cmNinjaLinkLineDeviceComputer.h
+ Source/cmNinjaNormalTargetGenerator.cxx
+ Source/cmNinjaNormalTargetGenerator.h
+ Source/cmNinjaTargetGenerator.cxx
+ Source/cmNinjaTargetGenerator.h
+ Source/cmNinjaTypes.h
+ Source/cmNinjaUtilityTargetGenerator.cxx
+ Source/cmNinjaUtilityTargetGenerator.h
+ Source/cmOSXBundleGenerator.cxx
+ Source/cmOSXBundleGenerator.h
+ Source/cmObjectLocation.cxx
+ Source/cmObjectLocation.h
+ Source/cmOptionCommand.cxx
+ Source/cmOptionCommand.h
+ Source/cmOrderDirectories.cxx
+ Source/cmOrderDirectories.h
+ Source/cmOutputConverter.cxx
+ Source/cmOutputConverter.h
+ Source/cmPackageInfoArguments.cxx
+ Source/cmPackageInfoArguments.h
+ Source/cmPackageInfoReader.cxx
+ Source/cmPackageInfoReader.h
+ Source/cmPackageState.h
+ Source/cmParseArgumentsCommand.cxx
+ Source/cmParseArgumentsCommand.h
+ Source/cmPathLabel.cxx
+ Source/cmPathLabel.h
+ Source/cmPathResolver.cxx
+ Source/cmPathResolver.h
+ Source/cmPkgConfigParser.cxx
+ Source/cmPkgConfigParser.h
+ Source/cmPkgConfigResolver.cxx
+ Source/cmPkgConfigResolver.h
+ Source/cmPlaceholderExpander.cxx
+ Source/cmPlaceholderExpander.h
+ Source/cmPlistParser.cxx
+ Source/cmPlistParser.h
+ Source/cmPolicies.cxx
+ Source/cmPolicies.h
+ Source/cmProcessOutput.cxx
+ Source/cmProcessOutput.h
+ Source/cmProcessTools.cxx
+ Source/cmProcessTools.h
+ Source/cmProjectCommand.cxx
+ Source/cmProjectCommand.h
+ Source/cmProjectInfoArguments.cxx
+ Source/cmProjectInfoArguments.h
+ Source/cmProperty.h
+ Source/cmPropertyDefinition.cxx
+ Source/cmPropertyDefinition.h
+ Source/cmPropertyMap.cxx
+ Source/cmPropertyMap.h
+ Source/cmQTWrapCPPCommand.cxx
+ Source/cmQTWrapCPPCommand.h
+ Source/cmQTWrapUICommand.cxx
+ Source/cmQTWrapUICommand.h
+ Source/cmQtAutoGen.cxx
+ Source/cmQtAutoGen.h
+ Source/cmQtAutoGenGlobalInitializer.cxx
+ Source/cmQtAutoGenGlobalInitializer.h
+ Source/cmQtAutoGenInitializer.cxx
+ Source/cmQtAutoGenInitializer.h
+ Source/cmQtAutoGenerator.cxx
+ Source/cmQtAutoGenerator.h
+ Source/cmQtAutoMocUic.cxx
+ Source/cmQtAutoMocUic.h
+ Source/cmQtAutoRcc.cxx
+ Source/cmQtAutoRcc.h
+ Source/cmRST.cxx
+ Source/cmRST.h
+ Source/cmRange.h
+ Source/cmRemoveCommand.cxx
+ Source/cmRemoveCommand.h
+ Source/cmRemoveDefinitionsCommand.cxx
+ Source/cmRemoveDefinitionsCommand.h
+ Source/cmReturnCommand.cxx
+ Source/cmReturnCommand.h
+ Source/cmRule.cxx
+ Source/cmRule.h
+ Source/cmRulePlaceholderExpander.cxx
+ Source/cmRulePlaceholderExpander.h
+ Source/cmRuntimeDependencyArchive.cxx
+ Source/cmRuntimeDependencyArchive.h
+ Source/cmSarif.cxx
+ Source/cmSarif.h
+ Source/cmSbomArguments.cxx
+ Source/cmSbomArguments.h
+ Source/cmSbomBuilder.cxx
+ Source/cmSbomBuilder.h
+ Source/cmSbomObject.h
+ Source/cmSbomSerializer.h
+ Source/cmScanDepFormat.cxx
+ Source/cmScanDepFormat.h
+ Source/cmScriptGenerator.cxx
+ Source/cmScriptGenerator.h
+ Source/cmSearchPath.cxx
+ Source/cmSearchPath.h
+ Source/cmSeparateArgumentsCommand.cxx
+ Source/cmSeparateArgumentsCommand.h
+ Source/cmSetCommand.cxx
+ Source/cmSetCommand.h
+ Source/cmSetDirectoryPropertiesCommand.cxx
+ Source/cmSetDirectoryPropertiesCommand.h
+ Source/cmSetPropertyCommand.cxx
+ Source/cmSetPropertyCommand.h
+ Source/cmSetSourceFilesPropertiesCommand.cxx
+ Source/cmSetSourceFilesPropertiesCommand.h
+ Source/cmSetTargetPropertiesCommand.cxx
+ Source/cmSetTargetPropertiesCommand.h
+ Source/cmSetTestsPropertiesCommand.cxx
+ Source/cmSetTestsPropertiesCommand.h
+ Source/cmSiteNameCommand.cxx
+ Source/cmSiteNameCommand.h
+ Source/cmSourceFile.cxx
+ Source/cmSourceFile.h
+ Source/cmSourceFileLocation.cxx
+ Source/cmSourceFileLocation.h
+ Source/cmSourceFileLocationKind.h
+ Source/cmSourceFilePropertyHelper.cxx
+ Source/cmSourceFilePropertyHelper.h
+ Source/cmSourceGroup.cxx
+ Source/cmSourceGroup.h
+ Source/cmSourceGroupCommand.cxx
+ Source/cmSourceGroupCommand.h
+ Source/cmSpdx.cxx
+ Source/cmSpdx.h
+ Source/cmSpdxSerializer.cxx
+ Source/cmSpdxSerializer.h
+ Source/cmSpecializedRule.cxx
+ Source/cmStandardLevel.h
+ Source/cmStandardLevelResolver.cxx
+ Source/cmStandardLevelResolver.h
+ Source/cmStandardLexer.h
+ Source/cmState.cxx
+ Source/cmState.h
+ Source/cmStateDirectory.cxx
+ Source/cmStateDirectory.h
+ Source/cmStatePrivate.h
+ Source/cmStateSnapshot.cxx
+ Source/cmStateSnapshot.h
+ Source/cmStateTypes.h
+ Source/cmStdIoConsole.cxx
+ Source/cmStdIoConsole.h
+ Source/cmStdIoInit.cxx
+ Source/cmStdIoInit.h
+ Source/cmStdIoStream.cxx
+ Source/cmStdIoStream.h
+ Source/cmStdIoTerminal.cxx
+ Source/cmStdIoTerminal.h
+ Source/cmString.cxx
+ Source/cmString.hxx
+ Source/cmStringAlgorithms.cxx
+ Source/cmStringAlgorithms.h
+ Source/cmStringCommand.cxx
+ Source/cmStringCommand.h
+ Source/cmStringReplaceHelper.cxx
+ Source/cmStringReplaceHelper.h
+ Source/cmSubcommandTable.cxx
+ Source/cmSubcommandTable.h
+ Source/cmSubdirCommand.cxx
+ Source/cmSubdirCommand.h
+ Source/cmSystemTools.cxx
+ Source/cmSystemTools.h
+ Source/cmTarget.cxx
+ Source/cmTarget.h
+ Source/cmTargetCompileDefinitionsCommand.cxx
+ Source/cmTargetCompileDefinitionsCommand.h
+ Source/cmTargetCompileFeaturesCommand.cxx
+ Source/cmTargetCompileFeaturesCommand.h
+ Source/cmTargetCompileOptionsCommand.cxx
+ Source/cmTargetCompileOptionsCommand.h
+ Source/cmTargetDepend.h
+ Source/cmTargetExport.h
+ Source/cmTargetIncludeDirectoriesCommand.cxx
+ Source/cmTargetIncludeDirectoriesCommand.h
+ Source/cmTargetLinkDirectoriesCommand.cxx
+ Source/cmTargetLinkDirectoriesCommand.h
+ Source/cmTargetLinkLibrariesCommand.cxx
+ Source/cmTargetLinkLibrariesCommand.h
+ Source/cmTargetLinkLibraryType.h
+ Source/cmTargetLinkOptionsCommand.cxx
+ Source/cmTargetLinkOptionsCommand.h
+ Source/cmTargetPrecompileHeadersCommand.cxx
+ Source/cmTargetPrecompileHeadersCommand.h
+ Source/cmTargetPropCommandBase.cxx
+ Source/cmTargetPropCommandBase.h
+ Source/cmTargetPropertyComputer.cxx
+ Source/cmTargetPropertyComputer.h
+ Source/cmTargetPropertyEntry.cxx
+ Source/cmTargetPropertyEntry.h
+ Source/cmTargetPropertyHelper.cxx
+ Source/cmTargetPropertyHelper.h
+ Source/cmTargetSourcesCommand.cxx
+ Source/cmTargetSourcesCommand.h
+ Source/cmTargetTraceDependencies.cxx
+ Source/cmTargetTraceDependencies.h
+ Source/cmTargetTypes.h
+ Source/cmTest.cxx
+ Source/cmTest.h
+ Source/cmTestDiscovery.h
+ Source/cmTestGenerator.cxx
+ Source/cmTestGenerator.h
+ Source/cmTestPropertyHelper.cxx
+ Source/cmTestPropertyHelper.h
+ Source/cmTimestamp.cxx
+ Source/cmTimestamp.h
+ Source/cmTransformDepfile.cxx
+ Source/cmTransformDepfile.h
+ Source/cmTryCompileCommand.cxx
+ Source/cmTryCompileCommand.h
+ Source/cmTryRunCommand.cxx
+ Source/cmTryRunCommand.h
+ Source/cmUVHandlePtr.cxx
+ Source/cmUVHandlePtr.h
+ Source/cmUVProcessChain.cxx
+ Source/cmUVProcessChain.h
+ Source/cmUVStream.h
+ Source/cmUVStreambuf.h
+ Source/cmUnreachable.h
+ Source/cmUnsetCommand.cxx
+ Source/cmUnsetCommand.h
+ Source/cmUtils.hxx
+ Source/cmUuid.cxx
+ Source/cmUuid.h
+ Source/cmValue.cxx
+ Source/cmValue.h
+ Source/cmVariableWatch.cxx
+ Source/cmVariableWatch.h
+ Source/cmVariableWatchCommand.cxx
+ Source/cmVariableWatchCommand.h
+ Source/cmVersion.cxx
+ Source/cmVersion.h
+ Source/cmVersionConfig.h.in
+ Source/cmVersionMacros.h
+ Source/cmVersion_Dependencies.cxx
+ Source/cmWhileCommand.cxx
+ Source/cmWhileCommand.h
+ Source/cmWindowsRegistry.cxx
+ Source/cmWindowsRegistry.h
+ Source/cmWorkerPool.cxx
+ Source/cmWorkerPool.h
+ Source/cmWorkingDirectory.cxx
+ Source/cmWorkingDirectory.h
+ Source/cmWriteFileCommand.cxx
+ Source/cmWriteFileCommand.h
+ Source/cmXMLParser.cxx
+ Source/cmXMLParser.h
+ Source/cmXMLSafe.cxx
+ Source/cmXMLSafe.h
+ Source/cmXMLWriter.cxx
+ Source/cmXMLWriter.h
+ Source/cmXcFramework.cxx
+ Source/cmXcFramework.h
+ Source/cm_codecvt.cxx
+ Source/cm_codecvt.hxx
+ Source/cm_codecvt_Encoding.hxx
+ Source/cm_fileno.cxx
+ Source/cm_fileno.hxx
+ Source/cm_parse_date.c
+ Source/cm_parse_date.h
+ Source/cm_sys_stat.h
+ Source/cm_utf8.c
+ Source/cm_utf8.h
+ Source/cmake.cxx
+ Source/cmake.h
+ Source/cmakemain.cxx
+ Source/cmcmd.cxx
+ Source/cmcmd.h
+ Source/ctest.cxx
+ Source/kwsys/Base64.c
+ Source/kwsys/Base64.h.in
+ Source/kwsys/CMakeLists.txt
+ Source/kwsys/CommandLineArguments.cxx
+ Source/kwsys/CommandLineArguments.hxx.in
+ Source/kwsys/Configure.h.in
+ Source/kwsys/Configure.hxx.in
+ Source/kwsys/Copyright.txt
+ Source/kwsys/Directory.cxx
+ Source/kwsys/Directory.hxx.in
+ Source/kwsys/DynamicLoader.cxx
+ Source/kwsys/DynamicLoader.hxx.in
+ Source/kwsys/Encoding.h.in
+ Source/kwsys/Encoding.hxx.in
+ Source/kwsys/EncodingC.c
+ Source/kwsys/EncodingCXX.cxx
+ Source/kwsys/FStream.cxx
+ Source/kwsys/FStream.hxx.in
+ Source/kwsys/Glob.cxx
+ Source/kwsys/Glob.hxx.in
+ Source/kwsys/MD5.c
+ Source/kwsys/MD5.h.in
+ Source/kwsys/Process.h.in
+ Source/kwsys/ProcessUNIX.c
+ Source/kwsys/RegularExpression.cxx
+ Source/kwsys/RegularExpression.hxx.in
+ Source/kwsys/Status.cxx
+ Source/kwsys/Status.hxx.in
+ Source/kwsys/String.c
+ Source/kwsys/String.h.in
+ Source/kwsys/System.c
+ Source/kwsys/System.h.in
+ Source/kwsys/SystemInformation.cxx
+ Source/kwsys/SystemInformation.hxx.in
+ Source/kwsys/SystemTools.cxx
+ Source/kwsys/SystemTools.hxx.in
+ Source/kwsys/kwsysPlatformTests.cmake
+ Source/kwsys/kwsysPlatformTestsC.c
+ Source/kwsys/kwsysPlatformTestsCXX.cxx
+ Source/kwsys/kwsysPrivate.h
+ Templates/*
+ Tests/.NoDartCoverage
+ Tests/CMakeLists.txt
+ Tests/CheckFortran.cmake
+ Tests/CheckSwift.cmake
+ Tests/EnforceConfig.cmake.in
+ Utilities/CMakeLists.txt
+ Utilities/Doxygen/CMakeLists.txt
+ Utilities/KWIML/CMakeLists.txt
+ Utilities/KWIML/Copyright.txt
+ Utilities/KWIML/include/*
+ Utilities/Sphinx/CMakeLists.txt
+ Utilities/Sphinx/cmake.py
+ Utilities/Sphinx/conf.py.in
+ Utilities/cm3p/archive.h
+ Utilities/cm3p/archive_entry.h
+ Utilities/cm3p/cppdap/io.h
+ Utilities/cm3p/cppdap/optional.h
+ Utilities/cm3p/cppdap/protocol.h
+ Utilities/cm3p/cppdap/session.h
+ Utilities/cm3p/cppdap/types.h
+ Utilities/cm3p/curl/*
+ Utilities/cm3p/expat.h
+ Utilities/cm3p/json/*
+ Utilities/cm3p/kwiml/*
+ Utilities/cm3p/rapidhash.h
+ Utilities/cm3p/rhash.h
+ Utilities/cm3p/uv.h
+ Utilities/cm3p/zlib.h
+ Utilities/cmThirdParty.h.in
+ Utilities/cmThirdPartyChecks.cmake
+ Utilities/cmcppdap/CMakeLists.txt
+ Utilities/cmcppdap/LICENSE
+ Utilities/cmcppdap/NOTICE
+ Utilities/cmcppdap/include/dap/any.h
+ Utilities/cmcppdap/include/dap/future.h
+ Utilities/cmcppdap/include/dap/io.h
+ Utilities/cmcppdap/include/dap/network.h
+ Utilities/cmcppdap/include/dap/optional.h
+ Utilities/cmcppdap/include/dap/protocol.h
+ Utilities/cmcppdap/include/dap/serialization.h
+ Utilities/cmcppdap/include/dap/session.h
+ Utilities/cmcppdap/include/dap/traits.h
+ Utilities/cmcppdap/include/dap/typeinfo.h
+ Utilities/cmcppdap/include/dap/typeof.h
+ Utilities/cmcppdap/include/dap/types.h
+ Utilities/cmcppdap/include/dap/variant.h
+ Utilities/cmcppdap/src/chan.h
+ Utilities/cmcppdap/src/content_stream.cpp
+ Utilities/cmcppdap/src/content_stream.h
+ Utilities/cmcppdap/src/io.cpp
+ Utilities/cmcppdap/src/json_serializer.h
+ Utilities/cmcppdap/src/jsoncpp_json_serializer.cpp
+ Utilities/cmcppdap/src/jsoncpp_json_serializer.h
+ Utilities/cmcppdap/src/network.cpp
+ Utilities/cmcppdap/src/null_json_serializer.cpp
+ Utilities/cmcppdap/src/null_json_serializer.h
+ Utilities/cmcppdap/src/protocol_events.cpp
+ Utilities/cmcppdap/src/protocol_requests.cpp
+ Utilities/cmcppdap/src/protocol_response.cpp
+ Utilities/cmcppdap/src/protocol_types.cpp
+ Utilities/cmcppdap/src/rwmutex.h
+ Utilities/cmcppdap/src/session.cpp
+ Utilities/cmcppdap/src/socket.cpp
+ Utilities/cmcppdap/src/socket.h
+ Utilities/cmcppdap/src/typeinfo.cpp
+ Utilities/cmcppdap/src/typeof.cpp
+ Utilities/cmelf/*
+ Utilities/cmjsoncpp/*
+ Utilities/cmlibarchive/COPYING
+ Utilities/cmlibarchive/libarchive/archive.h
+ Utilities/cmlibarchive/libarchive/archive_integer.h
+ Utilities/cmlibarchive/libarchive/archive_parse_date.c
+ Utilities/cmlibrhash/*
+ Utilities/cmlibuv/CMakeLists.txt
+ Utilities/cmlibuv/LICENSE
+ Utilities/cmlibuv/include/uv/darwin.h
+ Utilities/cmlibuv/include/uv/errno.h
+ Utilities/cmlibuv/include/uv/threadpool.h
+ Utilities/cmlibuv/include/uv/tree.h
+ Utilities/cmlibuv/include/uv/unix.h
+ Utilities/cmlibuv/include/uv/version.h
+ Utilities/cmlibuv/include/uv.h
+ Utilities/cmlibuv/src/fs-poll.c
+ Utilities/cmlibuv/src/heap-inl.h
+ Utilities/cmlibuv/src/idna.c
+ Utilities/cmlibuv/src/idna.h
+ Utilities/cmlibuv/src/inet.c
+ Utilities/cmlibuv/src/queue.h
+ Utilities/cmlibuv/src/strscpy.c
+ Utilities/cmlibuv/src/strscpy.h
+ Utilities/cmlibuv/src/strtok.c
+ Utilities/cmlibuv/src/strtok.h
+ Utilities/cmlibuv/src/threadpool.c
+ Utilities/cmlibuv/src/timer.c
+ Utilities/cmlibuv/src/unix/async.c
+ Utilities/cmlibuv/src/unix/bsd-ifaddrs.c
+ Utilities/cmlibuv/src/unix/core.c
+ Utilities/cmlibuv/src/unix/darwin-proctitle.c
+ Utilities/cmlibuv/src/unix/darwin-stub.h
+ Utilities/cmlibuv/src/unix/darwin-syscalls.h
+ Utilities/cmlibuv/src/unix/darwin.c
+ Utilities/cmlibuv/src/unix/dl.c
+ Utilities/cmlibuv/src/unix/fs.c
+ Utilities/cmlibuv/src/unix/fsevents.c
+ Utilities/cmlibuv/src/unix/getaddrinfo.c
+ Utilities/cmlibuv/src/unix/getnameinfo.c
+ Utilities/cmlibuv/src/unix/internal.h
+ Utilities/cmlibuv/src/unix/kqueue.c
+ Utilities/cmlibuv/src/unix/loop-watcher.c
+ Utilities/cmlibuv/src/unix/loop.c
+ Utilities/cmlibuv/src/unix/pipe.c
+ Utilities/cmlibuv/src/unix/poll.c
+ Utilities/cmlibuv/src/unix/process.c
+ Utilities/cmlibuv/src/unix/proctitle.c
+ Utilities/cmlibuv/src/unix/signal.c
+ Utilities/cmlibuv/src/unix/stream.c
+ Utilities/cmlibuv/src/unix/tcp.c
+ Utilities/cmlibuv/src/unix/thread.c
+ Utilities/cmlibuv/src/unix/tty.c
+ Utilities/cmlibuv/src/unix/udp.c
+ Utilities/cmlibuv/src/uv-common.c
+ Utilities/cmlibuv/src/uv-common.h
+ Utilities/cmlibuv/src/uv-data-getter-setters.c
+ Utilities/cmlibuv/src/version.c
+ Utilities/cmllpkgc/CMakeLists.txt
+ Utilities/cmllpkgc/LICENSE.rst
+ Utilities/cmllpkgc/llpkgc.h
+ Utilities/cmllpkgc/llpkgc_dep.c
+ Utilities/cmllpkgc/llpkgc_dep.h
+ Utilities/cmllpkgc/llpkgc_dep__internal.c
+ Utilities/cmllpkgc/llpkgc_dep__internal.h
+ Utilities/cmllpkgc/llpkgc_file.c
+ Utilities/cmllpkgc/llpkgc_file.h
+ Utilities/cmllpkgc/llpkgc_file__internal.c
+ Utilities/cmllpkgc/llpkgc_file__internal.h
+ Utilities/cmllpkgc/llpkgc_frag.c
+ Utilities/cmllpkgc/llpkgc_frag.h
+ Utilities/cmllpkgc/llpkgc_frag__internal.c
+ Utilities/cmllpkgc/llpkgc_frag__internal.h
+ Utilities/cmrapidhash/*
+ Utilities/std/CMakeLists.txt
+ Utilities/std/cm/algorithm
+ Utilities/std/cm/bits/*
+ Utilities/std/cm/filesystem
+ Utilities/std/cm/iterator
+ Utilities/std/cm/memory
+ Utilities/std/cm/optional
+ Utilities/std/cm/ranges
+ Utilities/std/cm/shared_mutex
+ Utilities/std/cm/string
+ Utilities/std/cm/string_view
+ Utilities/std/cm/type_traits
+ Utilities/std/cm/unordered_set
+ Utilities/std/cm/utility
+ Utilities/std/cm/vector
+ Utilities/std/cmSTL.hxx.in
+ Utilities/std/cmext/*
+ cmake_uninstall.cmake.in
+
+Files: *
+Copyright: 2000-2026 Kitware, Inc. and Contributors
+License: BSD-3-Clause
+
+Files: debian/*
+Copyright: 2026 The Blueberry Pie OS Authors
+License: BSD-2-Clause
+
+Files: debian/patches/no-ide-generator.patch
+Copyright: 2000-2026 Kitware, Inc. and Contributors
+ 2026 The Blueberry Pie OS Authors
+License: BSD-3-Clause and BSD-2-Clause
+
+Files: Modules/FindCUDA.cmake
+ Modules/FindCUDA/make2cmake.cmake
+ Modules/FindCUDA/parse_cubin.cmake
+Copyright: 2008-2009 NVIDIA Corporation
+ 2007-2009 Scientific Computing and Imaging Institute, University of Utah
+License: MIT
+
+Files: Modules/FindCUDA/run_nvcc.cmake
+Copyright: 2008-2009 NVIDIA Corporation
+License: MIT
+
+Files: Modules/FindCUDAToolkit.cmake
+ debian/build/obj/Utilities/Sphinx/man/cmake-modules.7
+Copyright: 2000-2026 Kitware, Inc. and Contributors
+ 2008-2009 NVIDIA Corporation
+ 2007-2009 Scientific Computing and Imaging Institute, University of Utah
+License: BSD-3-Clause and MIT
+
+Files: Source/LexerParser/cmDependsJavaParser.cxx
+ Source/LexerParser/cmExprParser.cxx
+Copyright: 1984, 1989-1990, 2000-2015, 2018-2021 Free Software Foundation, Inc.
+ 2000-2026 Kitware, Inc. and Contributors
+License: BSD-3-Clause and GPL-3.0-or-later with Bison-2.2 exception
+
+Files: Source/LexerParser/cmDependsJavaParserTokens.h
+ Source/LexerParser/cmExprParserTokens.h
+ Source/LexerParser/cmFortranParserTokens.h
+Copyright: 1984, 1989-1990, 2000-2015, 2018-2021 Free Software Foundation, Inc.
+License: GPL-3.0-or-later with Bison-2.2 exception
+
+Files: Source/LexerParser/cmFortranLexer.cxx
+ Source/LexerParser/cmFortranLexer.in.l
+ Source/LexerParser/cmFortranParser.y
+Copyright: 2000-2026 Kitware, Inc. and Contributors
+ 2000-2006 Erik Edelmann <erik.edelmann@iki.fi>
+License: BSD-3-Clause
+
+Files: Source/LexerParser/cmFortranParser.cxx
+Copyright: 1984, 1989-1990, 2000-2015, 2018-2021 Free Software Foundation, Inc.
+ 2000-2026 Kitware, Inc. and Contributors
+ 2000-2006 Erik Edelmann <erik.edelmann@iki.fi>
+License: BSD-3-Clause and GPL-3.0-or-later with Bison-2.2 exception
+
+Files: Source/cmUVStreambuf.h
+Copyright: 2000-2026 Kitware, Inc. and Contributors
+ 2007 Edd Dawson
+License: BSD-3-Clause and BSL-1.0
+
+Files: Source/kwsys/Base64.c
+ Source/kwsys/Base64.h.in
+ Source/kwsys/CMakeLists.txt
+ Source/kwsys/CommandLineArguments.cxx
+ Source/kwsys/CommandLineArguments.hxx.in
+ Source/kwsys/Configure.h.in
+ Source/kwsys/Configure.hxx.in
+ Source/kwsys/Copyright.txt
+ Source/kwsys/Directory.cxx
+ Source/kwsys/Directory.hxx.in
+ Source/kwsys/DynamicLoader.cxx
+ Source/kwsys/DynamicLoader.hxx.in
+ Source/kwsys/Encoding.h.in
+ Source/kwsys/Encoding.hxx.in
+ Source/kwsys/EncodingC.c
+ Source/kwsys/EncodingCXX.cxx
+ Source/kwsys/FStream.cxx
+ Source/kwsys/FStream.hxx.in
+ Source/kwsys/Glob.cxx
+ Source/kwsys/Glob.hxx.in
+ Source/kwsys/MD5.h.in
+ Source/kwsys/Process.h.in
+ Source/kwsys/ProcessUNIX.c
+ Source/kwsys/Status.cxx
+ Source/kwsys/Status.hxx.in
+ Source/kwsys/String.c
+ Source/kwsys/String.h.in
+ Source/kwsys/System.c
+ Source/kwsys/System.h.in
+ Source/kwsys/SystemInformation.cxx
+ Source/kwsys/SystemInformation.hxx.in
+ Source/kwsys/SystemTools.cxx
+ Source/kwsys/SystemTools.hxx.in
+ Source/kwsys/kwsysPlatformTests.cmake
+ Source/kwsys/kwsysPlatformTestsC.c
+ Source/kwsys/kwsysPlatformTestsCXX.cxx
+ Source/kwsys/kwsysPrivate.h
+ debian/build/obj/Source/cmsys/Base64.h
+ debian/build/obj/Source/cmsys/CommandLineArguments.hxx
+ debian/build/obj/Source/cmsys/Configure.h
+ debian/build/obj/Source/cmsys/Configure.hxx
+ debian/build/obj/Source/cmsys/Directory.hxx
+ debian/build/obj/Source/cmsys/DynamicLoader.hxx
+ debian/build/obj/Source/cmsys/Encoding.h
+ debian/build/obj/Source/cmsys/Encoding.hxx
+ debian/build/obj/Source/cmsys/FStream.hxx
+ debian/build/obj/Source/cmsys/Glob.hxx
+ debian/build/obj/Source/cmsys/MD5.h
+ debian/build/obj/Source/cmsys/Process.h
+ debian/build/obj/Source/cmsys/Status.hxx
+ debian/build/obj/Source/cmsys/String.h
+ debian/build/obj/Source/cmsys/System.h
+ debian/build/obj/Source/cmsys/SystemInformation.hxx
+ debian/build/obj/Source/cmsys/SystemTools.hxx
+Copyright: 2000-2016 Kitware, Inc. and Contributors
+License: BSD-3-Clause
+
+Files: Source/kwsys/MD5.c
+Copyright: 2000-2016 Kitware, Inc. and Contributors
+ 1999-2000, 2002 Aladdin Enterprises
+License: BSD-3-Clause and Zlib
+
+Files: Source/kwsys/RegularExpression.cxx
+Copyright: 2000-2016 Kitware, Inc. and Contributors
+ 1991 Texas Instruments Incorporated
+ 1986 University of Toronto
+License: BSD-3-Clause and LicenseRef-Texas-Instruments and Spencer-86
+
+Files: Source/kwsys/RegularExpression.hxx.in
+ debian/build/obj/Source/cmsys/RegularExpression.hxx
+Copyright: 2000-2016 Kitware, Inc. and Contributors
+ 1991 Texas Instruments Incorporated
+License: BSD-3-Clause and LicenseRef-Texas-Instruments-2
+
+Files: Utilities/KWIML/CMakeLists.txt
+Copyright: Kitware, Inc.
+License: BSD-3-Clause
+
+Files: Utilities/KWIML/Copyright.txt
+ Utilities/KWIML/include/kwiml/abi.h
+ Utilities/KWIML/include/kwiml/int.h
+ Utilities/KWIML/include/kwiml/version.h
+Copyright: 2010-2018 Kitware, Inc.
+License: BSD-3-Clause
+
+Files: Utilities/cmcppdap/LICENSE
+ Utilities/cmcppdap/NOTICE
+Copyright: Google LLC
+License: Apache-2.0
+
+Files: Utilities/cmcppdap/include/dap/any.h
+ Utilities/cmcppdap/include/dap/future.h
+ Utilities/cmcppdap/include/dap/io.h
+ Utilities/cmcppdap/include/dap/network.h
+ Utilities/cmcppdap/include/dap/optional.h
+ Utilities/cmcppdap/include/dap/protocol.h
+ Utilities/cmcppdap/include/dap/serialization.h
+ Utilities/cmcppdap/include/dap/session.h
+ Utilities/cmcppdap/include/dap/typeinfo.h
+ Utilities/cmcppdap/include/dap/typeof.h
+ Utilities/cmcppdap/include/dap/types.h
+ Utilities/cmcppdap/include/dap/variant.h
+ Utilities/cmcppdap/src/chan.h
+ Utilities/cmcppdap/src/content_stream.cpp
+ Utilities/cmcppdap/src/content_stream.h
+ Utilities/cmcppdap/src/io.cpp
+ Utilities/cmcppdap/src/network.cpp
+ Utilities/cmcppdap/src/protocol_events.cpp
+ Utilities/cmcppdap/src/protocol_requests.cpp
+ Utilities/cmcppdap/src/protocol_response.cpp
+ Utilities/cmcppdap/src/protocol_types.cpp
+ Utilities/cmcppdap/src/session.cpp
+ Utilities/cmcppdap/src/socket.cpp
+ Utilities/cmcppdap/src/socket.h
+ Utilities/cmcppdap/src/typeof.cpp
+Copyright: 2019 Google LLC
+License: Apache-2.0
+
+Files: Utilities/cmcppdap/include/dap/traits.h
+Copyright: 2021 Google LLC
+License: Apache-2.0
+
+Files: Utilities/cmcppdap/src/json_serializer.h
+ Utilities/cmcppdap/src/null_json_serializer.cpp
+ Utilities/cmcppdap/src/null_json_serializer.h
+ Utilities/cmcppdap/src/rwmutex.h
+ Utilities/cmcppdap/src/typeinfo.cpp
+Copyright: 2020 Google LLC
+License: Apache-2.0
+
+Files: Utilities/cmcppdap/src/jsoncpp_json_serializer.cpp
+ Utilities/cmcppdap/src/jsoncpp_json_serializer.h
+Copyright: 2023 Google LLC
+License: Apache-2.0
+
+Files: Utilities/cmelf/elf32.h
+ Utilities/cmelf/elf64.h
+Copyright: 1996-1998 John D. Polstra
+License: BSD-2-Clause
+
+Files: Utilities/cmelf/elf_common.h
+Copyright: 2017-2018 Dell EMC
+ 2000-2001, 2008, 2011 David E. O'Brien
+ 1998 John D. Polstra
+License: BSD-2-Clause
+
+Files: Utilities/cmjsoncpp/LICENSE
+ Utilities/cmjsoncpp/include/json/allocator.h
+ Utilities/cmjsoncpp/include/json/assertions.h
+ Utilities/cmjsoncpp/include/json/config.h
+ Utilities/cmjsoncpp/include/json/forwards.h
+ Utilities/cmjsoncpp/include/json/json.h
+ Utilities/cmjsoncpp/include/json/json_features.h
+ Utilities/cmjsoncpp/include/json/reader.h
+ Utilities/cmjsoncpp/include/json/value.h
+ Utilities/cmjsoncpp/include/json/version.h
+ Utilities/cmjsoncpp/include/json/writer.h
+ Utilities/cmjsoncpp/src/lib_json/json_tool.h
+ Utilities/cmjsoncpp/src/lib_json/json_valueiterator.inl
+Copyright: 2007-2010 Baptiste Lepilleur and The JsonCpp Authors
+License: MIT or public-domain
+
+Files: Utilities/cmjsoncpp/src/lib_json/json_reader.cpp
+Copyright: 2007-2011 Baptiste Lepilleur and The JsonCpp Authors
+ 2016 InfoTeCS JSC
+License: MIT or public-domain
+
+Files: Utilities/cmjsoncpp/src/lib_json/json_value.cpp
+ Utilities/cmjsoncpp/src/lib_json/json_writer.cpp
+Copyright: 2011 Baptiste Lepilleur and The JsonCpp Authors
+License: MIT or public-domain
+
+Files: Utilities/cmlibarchive/COPYING
+Copyright: Tim Kientzle
+License: LicenseRef-BSD-2-Clause-libarchive
+
+Files: Utilities/cmlibarchive/libarchive/archive.h
+Copyright: 2003-2010 Tim Kientzle
+License: BSD-2-Clause
+
+Files: Utilities/cmlibarchive/libarchive/archive_integer.h
+Copyright: 2026 Tobias Stoeckmann
+License: BSD-2-Clause
+
+Files: Utilities/cmlibarchive/libarchive/archive_parse_date.c
+Copyright: none
+License: public-domain
+
+Files: Utilities/cmlibrhash/COPYING
+ Utilities/cmlibrhash/librhash/algorithms.h
+ Utilities/cmlibrhash/librhash/byte_order.h
+ Utilities/cmlibrhash/librhash/hex.h
+ Utilities/cmlibrhash/librhash/md5.h
+ Utilities/cmlibrhash/librhash/rhash.h
+ Utilities/cmlibrhash/librhash/sha1.h
+ Utilities/cmlibrhash/librhash/sha256.h
+ Utilities/cmlibrhash/librhash/sha3.h
+ Utilities/cmlibrhash/librhash/sha512.h
+ Utilities/cmlibrhash/librhash/ustd.h
+ Utilities/cmlibrhash/librhash/util.h
+Copyright: 2005 Aleksey Kravchenko <rhash.admin@gmail.com>
+License: 0BSD
+
+Files: Utilities/cmlibrhash/librhash/algorithms.c
+Copyright: 2011 Aleksey Kravchenko <rhash.admin@gmail.com>
+License: 0BSD
+
+Files: Utilities/cmlibrhash/librhash/byte_order.c
+ Utilities/cmlibrhash/librhash/hex.c
+ Utilities/cmlibrhash/librhash/rhash.c
+ Utilities/cmlibrhash/librhash/sha1.c
+Copyright: 2008 Aleksey Kravchenko <rhash.admin@gmail.com>
+License: 0BSD
+
+Files: Utilities/cmlibrhash/librhash/md5.c
+Copyright: 2007 Aleksey Kravchenko <rhash.admin@gmail.com>
+License: 0BSD
+
+Files: Utilities/cmlibrhash/librhash/sha256.c
+ Utilities/cmlibrhash/librhash/sha512.c
+Copyright: 2010 Aleksey Kravchenko <rhash.admin@gmail.com>
+License: 0BSD
+
+Files: Utilities/cmlibrhash/librhash/sha3.c
+Copyright: 2013 Aleksey Kravchenko <rhash.admin@gmail.com>
+License: 0BSD
+
+Files: Utilities/cmlibrhash/librhash/util.c
+Copyright: 2020 Aleksey Kravchenko <rhash.admin@gmail.com>
+License: 0BSD
+
+Files: Utilities/cmlibuv/LICENSE
+ Utilities/cmlibuv/src/unix/darwin-syscalls.h
+Copyright: 2015-present libuv project contributors
+License: MIT
+
+Files: Utilities/cmlibuv/include/uv.h
+ Utilities/cmlibuv/include/uv/darwin.h
+ Utilities/cmlibuv/include/uv/errno.h
+ Utilities/cmlibuv/include/uv/threadpool.h
+ Utilities/cmlibuv/include/uv/unix.h
+ Utilities/cmlibuv/include/uv/version.h
+ Utilities/cmlibuv/src/fs-poll.c
+ Utilities/cmlibuv/src/threadpool.c
+ Utilities/cmlibuv/src/timer.c
+ Utilities/cmlibuv/src/unix/async.c
+ Utilities/cmlibuv/src/unix/core.c
+ Utilities/cmlibuv/src/unix/darwin-proctitle.c
+ Utilities/cmlibuv/src/unix/darwin.c
+ Utilities/cmlibuv/src/unix/dl.c
+ Utilities/cmlibuv/src/unix/fs.c
+ Utilities/cmlibuv/src/unix/fsevents.c
+ Utilities/cmlibuv/src/unix/getaddrinfo.c
+ Utilities/cmlibuv/src/unix/getnameinfo.c
+ Utilities/cmlibuv/src/unix/internal.h
+ Utilities/cmlibuv/src/unix/kqueue.c
+ Utilities/cmlibuv/src/unix/loop-watcher.c
+ Utilities/cmlibuv/src/unix/loop.c
+ Utilities/cmlibuv/src/unix/pipe.c
+ Utilities/cmlibuv/src/unix/poll.c
+ Utilities/cmlibuv/src/unix/process.c
+ Utilities/cmlibuv/src/unix/proctitle.c
+ Utilities/cmlibuv/src/unix/signal.c
+ Utilities/cmlibuv/src/unix/stream.c
+ Utilities/cmlibuv/src/unix/tcp.c
+ Utilities/cmlibuv/src/unix/thread.c
+ Utilities/cmlibuv/src/unix/tty.c
+ Utilities/cmlibuv/src/unix/udp.c
+ Utilities/cmlibuv/src/uv-common.c
+ Utilities/cmlibuv/src/uv-common.h
+ Utilities/cmlibuv/src/version.c
+Copyright: Joyent, Inc. and other Node contributors
+License: MIT
+
+Files: Utilities/cmlibuv/include/uv/tree.h
+Copyright: 2002 Niels Provos <provos@citi.umich.edu>
+License: BSD-2-Clause
+
+Files: Utilities/cmlibuv/src/heap-inl.h
+ Utilities/cmlibuv/src/queue.h
+Copyright: 2013 Ben Noordhuis <info@bnoordhuis.nl>
+License: ISC
+
+Files: Utilities/cmlibuv/src/idna.c
+ Utilities/cmlibuv/src/idna.h
+Copyright: libuv contributors
+License: ISC
+
+Files: Utilities/cmlibuv/src/inet.c
+Copyright: 2004 Internet Systems Consortium, Inc. ("ISC")
+ 1996-1999 Internet Software Consortium
+License: ISC
+
+Files: Utilities/cmlibuv/src/strscpy.c
+ Utilities/cmlibuv/src/strscpy.h
+ Utilities/cmlibuv/src/strtok.c
+ Utilities/cmlibuv/src/strtok.h
+ Utilities/cmlibuv/src/unix/bsd-ifaddrs.c
+ Utilities/cmlibuv/src/unix/darwin-stub.h
+ Utilities/cmlibuv/src/uv-data-getter-setters.c
+Copyright: libuv project contributors
+License: MIT
+
+Files: Utilities/cmllpkgc/LICENSE.rst
+ Utilities/cmllpkgc/llpkgc.h
+ Utilities/cmllpkgc/llpkgc_dep.c
+ Utilities/cmllpkgc/llpkgc_dep.h
+ Utilities/cmllpkgc/llpkgc_dep__internal.c
+ Utilities/cmllpkgc/llpkgc_dep__internal.h
+ Utilities/cmllpkgc/llpkgc_file.c
+ Utilities/cmllpkgc/llpkgc_file.h
+ Utilities/cmllpkgc/llpkgc_file__internal.c
+ Utilities/cmllpkgc/llpkgc_file__internal.h
+ Utilities/cmllpkgc/llpkgc_frag.c
+ Utilities/cmllpkgc/llpkgc_frag.h
+ Utilities/cmllpkgc/llpkgc_frag__internal.c
+ Utilities/cmllpkgc/llpkgc_frag__internal.h
+Copyright: 2024-2026 Kitware, Inc. and Contributors
+License: BSD-3-Clause
+
+Files: Utilities/cmrapidhash/LICENSE
+ Utilities/cmrapidhash/rapidhash.h
+Copyright: 2025 Nicolas De Carli
+License: MIT
+
+Files: debian/build/obj/Source/CPack/cmCPackConfigure.h
+ debian/build/obj/Source/cmConfigure.h
+ debian/build/obj/Source/cmVersionConfig.h
+ debian/build/obj/Utilities/Sphinx/man/cmake-buildsystem.7
+ debian/build/obj/Utilities/Sphinx/man/cmake-commands.7
+ debian/build/obj/Utilities/Sphinx/man/cmake-compile-features.7
+ debian/build/obj/Utilities/Sphinx/man/cmake-configure-log.7
+ debian/build/obj/Utilities/Sphinx/man/cmake-cxxmodules.7
+ debian/build/obj/Utilities/Sphinx/man/cmake-developer.7
+ debian/build/obj/Utilities/Sphinx/man/cmake-diagnostics.7
+ debian/build/obj/Utilities/Sphinx/man/cmake-env-variables.7
+ debian/build/obj/Utilities/Sphinx/man/cmake-file-api.7
+ debian/build/obj/Utilities/Sphinx/man/cmake-generator-expressions.7
+ debian/build/obj/Utilities/Sphinx/man/cmake-generators.7
+ debian/build/obj/Utilities/Sphinx/man/cmake-instrumentation.7
+ debian/build/obj/Utilities/Sphinx/man/cmake-language.7
+ debian/build/obj/Utilities/Sphinx/man/cmake-packages.7
+ debian/build/obj/Utilities/Sphinx/man/cmake-policies.7
+ debian/build/obj/Utilities/Sphinx/man/cmake-presets.7
+ debian/build/obj/Utilities/Sphinx/man/cmake-properties.7
+ debian/build/obj/Utilities/Sphinx/man/cmake-qt.7
+ debian/build/obj/Utilities/Sphinx/man/cmake-server.7
+ debian/build/obj/Utilities/Sphinx/man/cmake-toolchains.7
+ debian/build/obj/Utilities/Sphinx/man/cmake-variables.7
+ debian/build/obj/Utilities/Sphinx/man/cmake.1
+ debian/build/obj/Utilities/Sphinx/man/cpack-generators.7
+ debian/build/obj/Utilities/Sphinx/man/cpack.1
+ debian/build/obj/Utilities/Sphinx/man/ctest.1
+ debian/build/obj/Utilities/cmSTL.hxx
+ debian/build/obj/Utilities/cmThirdParty.h
+Copyright: 2000-2026 Kitware, Inc. and Contributors
+License: BSD-3-Clause
+
+License: BSD-3-Clause
+ Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions
+ are met:
+ .
+ * Redistributions of source code must retain the above copyright
+   notice, this list of conditions and the following disclaimer.
+ .
+ * Redistributions in binary form must reproduce the above copyright
+   notice, this list of conditions and the following disclaimer in the
+   documentation and/or other materials provided with the distribution.
+ .
+ * Neither the name of Kitware, Inc. nor the names of Contributors
+   may be used to endorse or promote products derived from this
+   software without specific prior written permission.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+ "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+ LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+ A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+ HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+ SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+ LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+ DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+ (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+License: BSD-2-Clause
+ Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions are
+ met:
+ .
+ 1. Redistributions of source code must retain the above copyright
+ notice, this list of conditions and the following disclaimer.
+ .
+ 2. Redistributions in binary form must reproduce the above copyright
+ notice, this list of conditions and the following disclaimer in the
+ documentation and/or other materials provided with the distribution.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS
+ IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED
+ TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A
+ PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+ HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+ SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
+ TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+ PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+ LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+ NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+License: LicenseRef-BSD-2-Clause-libarchive
+ Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions
+ are met:
+ 1. Redistributions of source code must retain the above copyright
+    notice, this list of conditions and the following disclaimer
+    in this position and unchanged.
+ 2. Redistributions in binary form must reproduce the above copyright
+    notice, this list of conditions and the following disclaimer in the
+    documentation and/or other materials provided with the distribution.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE AUTHOR(S) ``AS IS'' AND ANY EXPRESS OR
+ IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES
+ OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.
+ IN NO EVENT SHALL THE AUTHOR(S) BE LIABLE FOR ANY DIRECT, INDIRECT,
+ INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT
+ NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+ DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+ (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF
+ THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+License: MIT
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to
+ deal in the Software without restriction, including without limitation the
+ rights to use, copy, modify, merge, publish, distribute, sublicense, and/or
+ sell copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+ .
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+ .
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+ FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
+ IN THE SOFTWARE.
+
+License: ISC
+ Permission to use, copy, modify, and/or distribute this software for any
+ purpose with or without fee is hereby granted, provided that the above
+ copyright notice and this permission notice appear in all copies.
+ .
+ THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+ WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+ MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+ WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+License: 0BSD
+ Permission to use, copy, modify, and/or distribute this software for any
+ purpose with or without fee is hereby granted.
+ .
+ THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH
+ REGARD TO THIS SOFTWARE  INCLUDING ALL IMPLIED WARRANTIES OF  MERCHANTABILITY
+ AND FITNESS.  IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,
+ INDIRECT,  OR CONSEQUENTIAL DAMAGES  OR ANY DAMAGES WHATSOEVER RESULTING FROM
+ LOSS OF USE,  DATA OR PROFITS,  WHETHER IN AN ACTION OF CONTRACT,  NEGLIGENCE
+ OR OTHER TORTIOUS ACTION,  ARISING OUT OF  OR IN CONNECTION  WITH THE USE  OR
+ PERFORMANCE OF THIS SOFTWARE.
+
+License: Apache-2.0
+                                  Apache License
+                            Version 2.0, January 2004
+                         http://www.apache.org/licenses/
+ .
+    TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+ .
+    1. Definitions.
+ .
+       "License" shall mean the terms and conditions for use, reproduction,
+       and distribution as defined by Sections 1 through 9 of this document.
+ .
+       "Licensor" shall mean the copyright owner or entity authorized by
+       the copyright owner that is granting the License.
+ .
+       "Legal Entity" shall mean the union of the acting entity and all
+       other entities that control, are controlled by, or are under common
+       control with that entity. For the purposes of this definition,
+       "control" means (i) the power, direct or indirect, to cause the
+       direction or management of such entity, whether by contract or
+       otherwise, or (ii) ownership of fifty percent (50%) or more of the
+       outstanding shares, or (iii) beneficial ownership of such entity.
+ .
+       "You" (or "Your") shall mean an individual or Legal Entity
+       exercising permissions granted by this License.
+ .
+       "Source" form shall mean the preferred form for making modifications,
+       including but not limited to software source code, documentation
+       source, and configuration files.
+ .
+       "Object" form shall mean any form resulting from mechanical
+       transformation or translation of a Source form, including but
+       not limited to compiled object code, generated documentation,
+       and conversions to other media types.
+ .
+       "Work" shall mean the work of authorship, whether in Source or
+       Object form, made available under the License, as indicated by a
+       copyright notice that is included in or attached to the work
+       (an example is provided in the Appendix below).
+ .
+       "Derivative Works" shall mean any work, whether in Source or Object
+       form, that is based on (or derived from) the Work and for which the
+       editorial revisions, annotations, elaborations, or other modifications
+       represent, as a whole, an original work of authorship. For the purposes
+       of this License, Derivative Works shall not include works that remain
+       separable from, or merely link (or bind by name) to the interfaces of,
+       the Work and Derivative Works thereof.
+ .
+       "Contribution" shall mean any work of authorship, including
+       the original version of the Work and any modifications or additions
+       to that Work or Derivative Works thereof, that is intentionally
+       submitted to Licensor for inclusion in the Work by the copyright owner
+       or by an individual or Legal Entity authorized to submit on behalf of
+       the copyright owner. For the purposes of this definition, "submitted"
+       means any form of electronic, verbal, or written communication sent
+       to the Licensor or its representatives, including but not limited to
+       communication on electronic mailing lists, source code control systems,
+       and issue tracking systems that are managed by, or on behalf of, the
+       Licensor for the purpose of discussing and improving the Work, but
+       excluding communication that is conspicuously marked or otherwise
+       designated in writing by the copyright owner as "Not a Contribution."
+ .
+       "Contributor" shall mean Licensor and any individual or Legal Entity
+       on behalf of whom a Contribution has been received by Licensor and
+       subsequently incorporated within the Work.
+ .
+    2. Grant of Copyright License. Subject to the terms and conditions of
+       this License, each Contributor hereby grants to You a perpetual,
+       worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+       copyright license to reproduce, prepare Derivative Works of,
+       publicly display, publicly perform, sublicense, and distribute the
+       Work and such Derivative Works in Source or Object form.
+ .
+    3. Grant of Patent License. Subject to the terms and conditions of
+       this License, each Contributor hereby grants to You a perpetual,
+       worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+       (except as stated in this section) patent license to make, have made,
+       use, offer to sell, sell, import, and otherwise transfer the Work,
+       where such license applies only to those patent claims licensable
+       by such Contributor that are necessarily infringed by their
+       Contribution(s) alone or by combination of their Contribution(s)
+       with the Work to which such Contribution(s) was submitted. If You
+       institute patent litigation against any entity (including a
+       cross-claim or counterclaim in a lawsuit) alleging that the Work
+       or a Contribution incorporated within the Work constitutes direct
+       or contributory patent infringement, then any patent licenses
+       granted to You under this License for that Work shall terminate
+       as of the date such litigation is filed.
+ .
+    4. Redistribution. You may reproduce and distribute copies of the
+       Work or Derivative Works thereof in any medium, with or without
+       modifications, and in Source or Object form, provided that You
+       meet the following conditions:
+ .
+       (a) You must give any other recipients of the Work or
+           Derivative Works a copy of this License; and
+ .
+       (b) You must cause any modified files to carry prominent notices
+           stating that You changed the files; and
+ .
+       (c) You must retain, in the Source form of any Derivative Works
+           that You distribute, all copyright, patent, trademark, and
+           attribution notices from the Source form of the Work,
+           excluding those notices that do not pertain to any part of
+           the Derivative Works; and
+ .
+       (d) If the Work includes a "NOTICE" text file as part of its
+           distribution, then any Derivative Works that You distribute must
+           include a readable copy of the attribution notices contained
+           within such NOTICE file, excluding those notices that do not
+           pertain to any part of the Derivative Works, in at least one
+           of the following places: within a NOTICE text file distributed
+           as part of the Derivative Works; within the Source form or
+           documentation, if provided along with the Derivative Works; or,
+           within a display generated by the Derivative Works, if and
+           wherever such third-party notices normally appear. The contents
+           of the NOTICE file are for informational purposes only and
+           do not modify the License. You may add Your own attribution
+           notices within Derivative Works that You distribute, alongside
+           or as an addendum to the NOTICE text from the Work, provided
+           that such additional attribution notices cannot be construed
+           as modifying the License.
+ .
+       You may add Your own copyright statement to Your modifications and
+       may provide additional or different license terms and conditions
+       for use, reproduction, or distribution of Your modifications, or
+       for any such Derivative Works as a whole, provided Your use,
+       reproduction, and distribution of the Work otherwise complies with
+       the conditions stated in this License.
+ .
+    5. Submission of Contributions. Unless You explicitly state otherwise,
+       any Contribution intentionally submitted for inclusion in the Work
+       by You to the Licensor shall be under the terms and conditions of
+       this License, without any additional terms or conditions.
+       Notwithstanding the above, nothing herein shall supersede or modify
+       the terms of any separate license agreement you may have executed
+       with Licensor regarding such Contributions.
+ .
+    6. Trademarks. This License does not grant permission to use the trade
+       names, trademarks, service marks, or product names of the Licensor,
+       except as required for reasonable and customary use in describing the
+       origin of the Work and reproducing the content of the NOTICE file.
+ .
+    7. Disclaimer of Warranty. Unless required by applicable law or
+       agreed to in writing, Licensor provides the Work (and each
+       Contributor provides its Contributions) on an "AS IS" BASIS,
+       WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+       implied, including, without limitation, any warranties or conditions
+       of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+       PARTICULAR PURPOSE. You are solely responsible for determining the
+       appropriateness of using or redistributing the Work and assume any
+       risks associated with Your exercise of permissions under this License.
+ .
+    8. Limitation of Liability. In no event and under no legal theory,
+       whether in tort (including negligence), contract, or otherwise,
+       unless required by applicable law (such as deliberate and grossly
+       negligent acts) or agreed to in writing, shall any Contributor be
+       liable to You for damages, including any direct, indirect, special,
+       incidental, or consequential damages of any character arising as a
+       result of this License or out of the use or inability to use the
+       Work (including but not limited to damages for loss of goodwill,
+       work stoppage, computer failure or malfunction, or any and all
+       other commercial damages or losses), even if such Contributor
+       has been advised of the possibility of such damages.
+ .
+    9. Accepting Warranty or Additional Liability. While redistributing
+       the Work or Derivative Works thereof, You may choose to offer,
+       and charge a fee for, acceptance of support, warranty, indemnity,
+       or other liability obligations and/or rights consistent with this
+       License. However, in accepting such obligations, You may act only
+       on Your own behalf and on Your sole responsibility, not on behalf
+       of any other Contributor, and only if You agree to indemnify,
+       defend, and hold each Contributor harmless for any liability
+       incurred by, or claims asserted against, such Contributor by reason
+       of your accepting any such warranty or additional liability.
+ .
+    END OF TERMS AND CONDITIONS
+ .
+    APPENDIX: How to apply the Apache License to your work.
+ .
+       To apply the Apache License to your work, attach the following
+       boilerplate notice, with the fields enclosed by brackets "[]"
+       replaced with your own identifying information. (Don't include
+       the brackets!)  The text should be enclosed in the appropriate
+       comment syntax for the file format. We also recommend that a
+       file or class name and description of purpose be included on the
+       same "printed page" as the copyright notice for easier
+       identification within third-party archives.
+ .
+    Copyright [yyyy] [name of copyright owner]
+ .
+    Licensed under the Apache License, Version 2.0 (the "License");
+    you may not use this file except in compliance with the License.
+    You may obtain a copy of the License at
+ .
+        http://www.apache.org/licenses/LICENSE-2.0
+ .
+    Unless required by applicable law or agreed to in writing, software
+    distributed under the License is distributed on an "AS IS" BASIS,
+    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+    See the License for the specific language governing permissions and
+    limitations under the License.
+
+License: BSL-1.0
+ Boost Software License - Version 1.0 - August 17th, 2003
+ .
+ Permission is hereby granted, free of charge, to any person or organization
+ obtaining a copy of the software and accompanying documentation covered by
+ this license (the "Software") to use, reproduce, display, distribute,
+ execute, and transmit the Software, and to prepare derivative works of the
+ Software, and to permit third-parties to whom the Software is furnished to
+ do so, all subject to the following:
+ .
+ The copyright notices in the Software and this entire statement, including
+ the above license grant, this restriction and the following disclaimer,
+ must be included in all copies of the Software, in whole or in part, and
+ all derivative works of the Software, unless such copies or derivative
+ works are solely in the form of machine-executable object code generated by
+ a source language processor.
+ .
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT. IN NO EVENT
+ SHALL THE COPYRIGHT HOLDERS OR ANYONE DISTRIBUTING THE SOFTWARE BE LIABLE
+ FOR ANY DAMAGES OR OTHER LIABILITY, WHETHER IN CONTRACT, TORT OR OTHERWISE,
+ ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+ DEALINGS IN THE SOFTWARE.
+
+License: Zlib
+ This software is provided 'as-is', without any express or implied
+ warranty.  In no event will the authors be held liable for any damages
+ arising from the use of this software.
+ .
+ Permission is granted to anyone to use this software for any purpose,
+ including commercial applications, and to alter it and redistribute it
+ freely, subject to the following restrictions:
+ .
+ 1. The origin of this software must not be misrepresented; you must not
+    claim that you wrote the original software. If you use this software
+    in a product, an acknowledgment in the product documentation would be
+    appreciated but is not required.
+ 2. Altered source versions must be plainly marked as such, and must not be
+    misrepresented as being the original software.
+ 3. This notice may not be removed or altered from any source distribution.
+
+License: Spencer-86
+ Permission is granted to anyone to use this software for any
+ purpose on any computer system, and to redistribute it freely,
+ subject to the following restrictions:
+ .
+ 1. The author is not responsible for the consequences of use of
+         this software, no matter how awful, even if they arise
+         from defects in it.
+ .
+ 2. The origin of this software must not be misrepresented, either
+         by explicit claim or by omission.
+ .
+ 3. Altered versions must be plainly marked as such, and must not
+         be misrepresented as being the original software.
+
+License: LicenseRef-Texas-Instruments
+ Permission is granted to any individual or institution to use, copy, modify
+ and distribute this software, provided that this complete copyright and
+ permission notice is maintained, intact, in all copies and supporting
+ documentation.
+ .
+ Texas Instruments Incorporated provides this software "as is" without
+ express or implied warranty.
+
+License: LicenseRef-Texas-Instruments-2
+ Permission is granted to any individual or institution to use, copy, modify,
+ and distribute this software, provided that this complete copyright and
+ permission notice is maintained, intact, in all copies and supporting
+ documentation.
+ .
+ Texas Instruments Incorporated provides this software "as is" without
+ express or implied warranty.
+
+License: public-domain
+ This code is in the public domain and has no copyright.
+ .
+ This is a plain C recursive-descent translation of an old
+ public-domain YACC grammar that has been used for parsing dates in
+ very many open-source projects.
+ .
+ Since the original authors were generous enough to donate their
+ work to the public domain, I feel compelled to match their
+ generosity.
+ .
+ Tim Kientzle, February 2009.
+ .
+ The JsonCpp library's source code, including accompanying documentation,
+ tests and demonstration applications, are licensed under the following
+ conditions...
+ .
+ Baptiste Lepilleur and The JsonCpp Authors explicitly disclaim copyright in all
+ jurisdictions which recognize such a disclaimer. In such jurisdictions,
+ this software is released into the Public Domain.
+ .
+ In jurisdictions which do not recognize Public Domain property (e.g. Germany as of
+ 2010), this software is Copyright (c) 2007-2010 by Baptiste Lepilleur and
+ The JsonCpp Authors, and is released under the terms of the MIT License (see below).
+ .
+ In jurisdictions which recognize Public Domain property, the user of this
+ software may choose to accept it either as 1) Public Domain, 2) under the
+ conditions of the MIT License (see below), or 3) under the terms of dual
+ Public Domain/MIT License conditions described here, as they choose.
+
+License: GPL-3.0-or-later with Bison-2.2 exception
+                     GNU GENERAL PUBLIC LICENSE
+                        Version 3, 29 June 2007
+ .
+  Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>
+  Everyone is permitted to copy and distribute verbatim copies
+  of this license document, but changing it is not allowed.
+ .
+                             Preamble
+ .
+   The GNU General Public License is a free, copyleft license for
+ software and other kinds of works.
+ .
+   The licenses for most software and other practical works are designed
+ to take away your freedom to share and change the works.  By contrast,
+ the GNU General Public License is intended to guarantee your freedom to
+ share and change all versions of a program--to make sure it remains free
+ software for all its users.  We, the Free Software Foundation, use the
+ GNU General Public License for most of our software; it applies also to
+ any other work released this way by its authors.  You can apply it to
+ your programs, too.
+ .
+   When we speak of free software, we are referring to freedom, not
+ price.  Our General Public Licenses are designed to make sure that you
+ have the freedom to distribute copies of free software (and charge for
+ them if you wish), that you receive source code or can get it if you
+ want it, that you can change the software or use pieces of it in new
+ free programs, and that you know you can do these things.
+ .
+   To protect your rights, we need to prevent others from denying you
+ these rights or asking you to surrender the rights.  Therefore, you have
+ certain responsibilities if you distribute copies of the software, or if
+ you modify it: responsibilities to respect the freedom of others.
+ .
+   For example, if you distribute copies of such a program, whether
+ gratis or for a fee, you must pass on to the recipients the same
+ freedoms that you received.  You must make sure that they, too, receive
+ or can get the source code.  And you must show them these terms so they
+ know their rights.
+ .
+   Developers that use the GNU GPL protect your rights with two steps:
+ (1) assert copyright on the software, and (2) offer you this License
+ giving you legal permission to copy, distribute and/or modify it.
+ .
+   For the developers' and authors' protection, the GPL clearly explains
+ that there is no warranty for this free software.  For both users' and
+ authors' sake, the GPL requires that modified versions be marked as
+ changed, so that their problems will not be attributed erroneously to
+ authors of previous versions.
+ .
+   Some devices are designed to deny users access to install or run
+ modified versions of the software inside them, although the manufacturer
+ can do so.  This is fundamentally incompatible with the aim of
+ protecting users' freedom to change the software.  The systematic
+ pattern of such abuse occurs in the area of products for individuals to
+ use, which is precisely where it is most unacceptable.  Therefore, we
+ have designed this version of the GPL to prohibit the practice for those
+ products.  If such problems arise substantially in other domains, we
+ stand ready to extend this provision to those domains in future versions
+ of the GPL, as needed to protect the freedom of users.
+ .
+   Finally, every program is threatened constantly by software patents.
+ States should not allow patents to restrict development and use of
+ software on general-purpose computers, but in those that do, we wish to
+ avoid the special danger that patents applied to a free program could
+ make it effectively proprietary.  To prevent this, the GPL assures that
+ patents cannot be used to render the program non-free.
+ .
+   The precise terms and conditions for copying, distribution and
+ modification follow.
+ .
+                        TERMS AND CONDITIONS
+ .
+   0. Definitions.
+ .
+   "This License" refers to version 3 of the GNU General Public License.
+ .
+   "Copyright" also means copyright-like laws that apply to other kinds of
+ works, such as semiconductor masks.
+ .
+   "The Program" refers to any copyrightable work licensed under this
+ License.  Each licensee is addressed as "you".  "Licensees" and
+ "recipients" may be individuals or organizations.
+ .
+   To "modify" a work means to copy from or adapt all or part of the work
+ in a fashion requiring copyright permission, other than the making of an
+ exact copy.  The resulting work is called a "modified version" of the
+ earlier work or a work "based on" the earlier work.
+ .
+   A "covered work" means either the unmodified Program or a work based
+ on the Program.
+ .
+   To "propagate" a work means to do anything with it that, without
+ permission, would make you directly or secondarily liable for
+ infringement under applicable copyright law, except executing it on a
+ computer or modifying a private copy.  Propagation includes copying,
+ distribution (with or without modification), making available to the
+ public, and in some countries other activities as well.
+ .
+   To "convey" a work means any kind of propagation that enables other
+ parties to make or receive copies.  Mere interaction with a user through
+ a computer network, with no transfer of a copy, is not conveying.
+ .
+   An interactive user interface displays "Appropriate Legal Notices"
+ to the extent that it includes a convenient and prominently visible
+ feature that (1) displays an appropriate copyright notice, and (2)
+ tells the user that there is no warranty for the work (except to the
+ extent that warranties are provided), that licensees may convey the
+ work under this License, and how to view a copy of this License.  If
+ the interface presents a list of user commands or options, such as a
+ menu, a prominent item in the list meets this criterion.
+ .
+   1. Source Code.
+ .
+   The "source code" for a work means the preferred form of the work
+ for making modifications to it.  "Object code" means any non-source
+ form of a work.
+ .
+   A "Standard Interface" means an interface that either is an official
+ standard defined by a recognized standards body, or, in the case of
+ interfaces specified for a particular programming language, one that
+ is widely used among developers working in that language.
+ .
+   The "System Libraries" of an executable work include anything, other
+ than the work as a whole, that (a) is included in the normal form of
+ packaging a Major Component, but which is not part of that Major
+ Component, and (b) serves only to enable use of the work with that
+ Major Component, or to implement a Standard Interface for which an
+ implementation is available to the public in source code form.  A
+ "Major Component", in this context, means a major essential component
+ (kernel, window system, and so on) of the specific operating system
+ (if any) on which the executable work runs, or a compiler used to
+ produce the work, or an object code interpreter used to run it.
+ .
+   The "Corresponding Source" for a work in object code form means all
+ the source code needed to generate, install, and (for an executable
+ work) run the object code and to modify the work, including scripts to
+ control those activities.  However, it does not include the work's
+ System Libraries, or general-purpose tools or generally available free
+ programs which are used unmodified in performing those activities but
+ which are not part of the work.  For example, Corresponding Source
+ includes interface definition files associated with source files for
+ the work, and the source code for shared libraries and dynamically
+ linked subprograms that the work is specifically designed to require,
+ such as by intimate data communication or control flow between those
+ subprograms and other parts of the work.
+ .
+   The Corresponding Source need not include anything that users
+ can regenerate automatically from other parts of the Corresponding
+ Source.
+ .
+   The Corresponding Source for a work in source code form is that
+ same work.
+ .
+   2. Basic Permissions.
+ .
+   All rights granted under this License are granted for the term of
+ copyright on the Program, and are irrevocable provided the stated
+ conditions are met.  This License explicitly affirms your unlimited
+ permission to run the unmodified Program.  The output from running a
+ covered work is covered by this License only if the output, given its
+ content, constitutes a covered work.  This License acknowledges your
+ rights of fair use or other equivalent, as provided by copyright law.
+ .
+   You may make, run and propagate covered works that you do not
+ convey, without conditions so long as your license otherwise remains
+ in force.  You may convey covered works to others for the sole purpose
+ of having them make modifications exclusively for you, or provide you
+ with facilities for running those works, provided that you comply with
+ the terms of this License in conveying all material for which you do
+ not control copyright.  Those thus making or running the covered works
+ for you must do so exclusively on your behalf, under your direction
+ and control, on terms that prohibit them from making any copies of
+ your copyrighted material outside their relationship with you.
+ .
+   Conveying under any other circumstances is permitted solely under
+ the conditions stated below.  Sublicensing is not allowed; section 10
+ makes it unnecessary.
+ .
+   3. Protecting Users' Legal Rights From Anti-Circumvention Law.
+ .
+   No covered work shall be deemed part of an effective technological
+ measure under any applicable law fulfilling obligations under article
+ 11 of the WIPO copyright treaty adopted on 20 December 1996, or
+ similar laws prohibiting or restricting circumvention of such
+ measures.
+ .
+   When you convey a covered work, you waive any legal power to forbid
+ circumvention of technological measures to the extent such circumvention
+ is effected by exercising rights under this License with respect to
+ the covered work, and you disclaim any intention to limit operation or
+ modification of the work as a means of enforcing, against the work's
+ users, your or third parties' legal rights to forbid circumvention of
+ technological measures.
+ .
+   4. Conveying Verbatim Copies.
+ .
+   You may convey verbatim copies of the Program's source code as you
+ receive it, in any medium, provided that you conspicuously and
+ appropriately publish on each copy an appropriate copyright notice;
+ keep intact all notices stating that this License and any
+ non-permissive terms added in accord with section 7 apply to the code;
+ keep intact all notices of the absence of any warranty; and give all
+ recipients a copy of this License along with the Program.
+ .
+   You may charge any price or no price for each copy that you convey,
+ and you may offer support or warranty protection for a fee.
+ .
+   5. Conveying Modified Source Versions.
+ .
+   You may convey a work based on the Program, or the modifications to
+ produce it from the Program, in the form of source code under the
+ terms of section 4, provided that you also meet all of these conditions:
+ .
+     a) The work must carry prominent notices stating that you modified
+     it, and giving a relevant date.
+ .
+     b) The work must carry prominent notices stating that it is
+     released under this License and any conditions added under section
+     7.  This requirement modifies the requirement in section 4 to
+     "keep intact all notices".
+ .
+     c) You must license the entire work, as a whole, under this
+     License to anyone who comes into possession of a copy.  This
+     License will therefore apply, along with any applicable section 7
+     additional terms, to the whole of the work, and all its parts,
+     regardless of how they are packaged.  This License gives no
+     permission to license the work in any other way, but it does not
+     invalidate such permission if you have separately received it.
+ .
+     d) If the work has interactive user interfaces, each must display
+     Appropriate Legal Notices; however, if the Program has interactive
+     interfaces that do not display Appropriate Legal Notices, your
+     work need not make them do so.
+ .
+   A compilation of a covered work with other separate and independent
+ works, which are not by their nature extensions of the covered work,
+ and which are not combined with it such as to form a larger program,
+ in or on a volume of a storage or distribution medium, is called an
+ "aggregate" if the compilation and its resulting copyright are not
+ used to limit the access or legal rights of the compilation's users
+ beyond what the individual works permit.  Inclusion of a covered work
+ in an aggregate does not cause this License to apply to the other
+ parts of the aggregate.
+ .
+   6. Conveying Non-Source Forms.
+ .
+   You may convey a covered work in object code form under the terms
+ of sections 4 and 5, provided that you also convey the
+ machine-readable Corresponding Source under the terms of this License,
+ in one of these ways:
+ .
+     a) Convey the object code in, or embodied in, a physical product
+     (including a physical distribution medium), accompanied by the
+     Corresponding Source fixed on a durable physical medium
+     customarily used for software interchange.
+ .
+     b) Convey the object code in, or embodied in, a physical product
+     (including a physical distribution medium), accompanied by a
+     written offer, valid for at least three years and valid for as
+     long as you offer spare parts or customer support for that product
+     model, to give anyone who possesses the object code either (1) a
+     copy of the Corresponding Source for all the software in the
+     product that is covered by this License, on a durable physical
+     medium customarily used for software interchange, for a price no
+     more than your reasonable cost of physically performing this
+     conveying of source, or (2) access to copy the
+     Corresponding Source from a network server at no charge.
+ .
+     c) Convey individual copies of the object code with a copy of the
+     written offer to provide the Corresponding Source.  This
+     alternative is allowed only occasionally and noncommercially, and
+     only if you received the object code with such an offer, in accord
+     with subsection 6b.
+ .
+     d) Convey the object code by offering access from a designated
+     place (gratis or for a charge), and offer equivalent access to the
+     Corresponding Source in the same way through the same place at no
+     further charge.  You need not require recipients to copy the
+     Corresponding Source along with the object code.  If the place to
+     copy the object code is a network server, the Corresponding Source
+     may be on a different server (operated by you or a third party)
+     that supports equivalent copying facilities, provided you maintain
+     clear directions next to the object code saying where to find the
+     Corresponding Source.  Regardless of what server hosts the
+     Corresponding Source, you remain obligated to ensure that it is
+     available for as long as needed to satisfy these requirements.
+ .
+     e) Convey the object code using peer-to-peer transmission, provided
+     you inform other peers where the object code and Corresponding
+     Source of the work are being offered to the general public at no
+     charge under subsection 6d.
+ .
+   A separable portion of the object code, whose source code is excluded
+ from the Corresponding Source as a System Library, need not be
+ included in conveying the object code work.
+ .
+   A "User Product" is either (1) a "consumer product", which means any
+ tangible personal property which is normally used for personal, family,
+ or household purposes, or (2) anything designed or sold for incorporation
+ into a dwelling.  In determining whether a product is a consumer product,
+ doubtful cases shall be resolved in favor of coverage.  For a particular
+ product received by a particular user, "normally used" refers to a
+ typical or common use of that class of product, regardless of the status
+ of the particular user or of the way in which the particular user
+ actually uses, or expects or is expected to use, the product.  A product
+ is a consumer product regardless of whether the product has substantial
+ commercial, industrial or non-consumer uses, unless such uses represent
+ the only significant mode of use of the product.
+ .
+   "Installation Information" for a User Product means any methods,
+ procedures, authorization keys, or other information required to install
+ and execute modified versions of a covered work in that User Product from
+ a modified version of its Corresponding Source.  The information must
+ suffice to ensure that the continued functioning of the modified object
+ code is in no case prevented or interfered with solely because
+ modification has been made.
+ .
+   If you convey an object code work under this section in, or with, or
+ specifically for use in, a User Product, and the conveying occurs as
+ part of a transaction in which the right of possession and use of the
+ User Product is transferred to the recipient in perpetuity or for a
+ fixed term (regardless of how the transaction is characterized), the
+ Corresponding Source conveyed under this section must be accompanied
+ by the Installation Information.  But this requirement does not apply
+ if neither you nor any third party retains the ability to install
+ modified object code on the User Product (for example, the work has
+ been installed in ROM).
+ .
+   The requirement to provide Installation Information does not include a
+ requirement to continue to provide support service, warranty, or updates
+ for a work that has been modified or installed by the recipient, or for
+ the User Product in which it has been modified or installed.  Access to a
+ network may be denied when the modification itself materially and
+ adversely affects the operation of the network or violates the rules and
+ protocols for communication across the network.
+ .
+   Corresponding Source conveyed, and Installation Information provided,
+ in accord with this section must be in a format that is publicly
+ documented (and with an implementation available to the public in
+ source code form), and must require no special password or key for
+ unpacking, reading or copying.
+ .
+   7. Additional Terms.
+ .
+   "Additional permissions" are terms that supplement the terms of this
+ License by making exceptions from one or more of its conditions.
+ Additional permissions that are applicable to the entire Program shall
+ be treated as though they were included in this License, to the extent
+ that they are valid under applicable law.  If additional permissions
+ apply only to part of the Program, that part may be used separately
+ under those permissions, but the entire Program remains governed by
+ this License without regard to the additional permissions.
+ .
+   When you convey a copy of a covered work, you may at your option
+ remove any additional permissions from that copy, or from any part of
+ it.  (Additional permissions may be written to require their own
+ removal in certain cases when you modify the work.)  You may place
+ additional permissions on material, added by you to a covered work,
+ for which you have or can give appropriate copyright permission.
+ .
+   Notwithstanding any other provision of this License, for material you
+ add to a covered work, you may (if authorized by the copyright holders of
+ that material) supplement the terms of this License with terms:
+ .
+     a) Disclaiming warranty or limiting liability differently from the
+     terms of sections 15 and 16 of this License; or
+ .
+     b) Requiring preservation of specified reasonable legal notices or
+     author attributions in that material or in the Appropriate Legal
+     Notices displayed by works containing it; or
+ .
+     c) Prohibiting misrepresentation of the origin of that material, or
+     requiring that modified versions of such material be marked in
+     reasonable ways as different from the original version; or
+ .
+     d) Limiting the use for publicity purposes of names of licensors or
+     authors of the material; or
+ .
+     e) Declining to grant rights under trademark law for use of some
+     trade names, trademarks, or service marks; or
+ .
+     f) Requiring indemnification of licensors and authors of that
+     material by anyone who conveys the material (or modified versions of
+     it) with contractual assumptions of liability to the recipient, for
+     any liability that these contractual assumptions directly impose on
+     those licensors and authors.
+ .
+   All other non-permissive additional terms are considered "further
+ restrictions" within the meaning of section 10.  If the Program as you
+ received it, or any part of it, contains a notice stating that it is
+ governed by this License along with a term that is a further
+ restriction, you may remove that term.  If a license document contains
+ a further restriction but permits relicensing or conveying under this
+ License, you may add to a covered work material governed by the terms
+ of that license document, provided that the further restriction does
+ not survive such relicensing or conveying.
+ .
+   If you add terms to a covered work in accord with this section, you
+ must place, in the relevant source files, a statement of the
+ additional terms that apply to those files, or a notice indicating
+ where to find the applicable terms.
+ .
+   Additional terms, permissive or non-permissive, may be stated in the
+ form of a separately written license, or stated as exceptions;
+ the above requirements apply either way.
+ .
+   8. Termination.
+ .
+   You may not propagate or modify a covered work except as expressly
+ provided under this License.  Any attempt otherwise to propagate or
+ modify it is void, and will automatically terminate your rights under
+ this License (including any patent licenses granted under the third
+ paragraph of section 11).
+ .
+   However, if you cease all violation of this License, then your
+ license from a particular copyright holder is reinstated (a)
+ provisionally, unless and until the copyright holder explicitly and
+ finally terminates your license, and (b) permanently, if the copyright
+ holder fails to notify you of the violation by some reasonable means
+ prior to 60 days after the cessation.
+ .
+   Moreover, your license from a particular copyright holder is
+ reinstated permanently if the copyright holder notifies you of the
+ violation by some reasonable means, this is the first time you have
+ received notice of violation of this License (for any work) from that
+ copyright holder, and you cure the violation prior to 30 days after
+ your receipt of the notice.
+ .
+   Termination of your rights under this section does not terminate the
+ licenses of parties who have received copies or rights from you under
+ this License.  If your rights have been terminated and not permanently
+ reinstated, you do not qualify to receive new licenses for the same
+ material under section 10.
+ .
+   9. Acceptance Not Required for Having Copies.
+ .
+   You are not required to accept this License in order to receive or
+ run a copy of the Program.  Ancillary propagation of a covered work
+ occurring solely as a consequence of using peer-to-peer transmission
+ to receive a copy likewise does not require acceptance.  However,
+ nothing other than this License grants you permission to propagate or
+ modify any covered work.  These actions infringe copyright if you do
+ not accept this License.  Therefore, by modifying or propagating a
+ covered work, you indicate your acceptance of this License to do so.
+ .
+   10. Automatic Licensing of Downstream Recipients.
+ .
+   Each time you convey a covered work, the recipient automatically
+ receives a license from the original licensors, to run, modify and
+ propagate that work, subject to this License.  You are not responsible
+ for enforcing compliance by third parties with this License.
+ .
+   An "entity transaction" is a transaction transferring control of an
+ organization, or substantially all assets of one, or subdividing an
+ organization, or merging organizations.  If propagation of a covered
+ work results from an entity transaction, each party to that
+ transaction who receives a copy of the work also receives whatever
+ licenses to the work the party's predecessor in interest had or could
+ give under the previous paragraph, plus a right to possession of the
+ Corresponding Source of the work from the predecessor in interest, if
+ the predecessor has it or can get it with reasonable efforts.
+ .
+   You may not impose any further restrictions on the exercise of the
+ rights granted or affirmed under this License.  For example, you may
+ not impose a license fee, royalty, or other charge for exercise of
+ rights granted under this License, and you may not initiate litigation
+ (including a cross-claim or counterclaim in a lawsuit) alleging that
+ any patent claim is infringed by making, using, selling, offering for
+ sale, or importing the Program or any portion of it.
+ .
+   11. Patents.
+ .
+   A "contributor" is a copyright holder who authorizes use under this
+ License of the Program or a work on which the Program is based.  The
+ work thus licensed is called the contributor's "contributor version".
+ .
+   A contributor's "essential patent claims" are all patent claims
+ owned or controlled by the contributor, whether already acquired or
+ hereafter acquired, that would be infringed by some manner, permitted
+ by this License, of making, using, or selling its contributor version,
+ but do not include claims that would be infringed only as a
+ consequence of further modification of the contributor version.  For
+ purposes of this definition, "control" includes the right to grant
+ patent sublicenses in a manner consistent with the requirements of
+ this License.
+ .
+   Each contributor grants you a non-exclusive, worldwide, royalty-free
+ patent license under the contributor's essential patent claims, to
+ make, use, sell, offer for sale, import and otherwise run, modify and
+ propagate the contents of its contributor version.
+ .
+   In the following three paragraphs, a "patent license" is any express
+ agreement or commitment, however denominated, not to enforce a patent
+ (such as an express permission to practice a patent or covenant not to
+ sue for patent infringement).  To "grant" such a patent license to a
+ party means to make such an agreement or commitment not to enforce a
+ patent against the party.
+ .
+   If you convey a covered work, knowingly relying on a patent license,
+ and the Corresponding Source of the work is not available for anyone
+ to copy, free of charge and under the terms of this License, through a
+ publicly available network server or other readily accessible means,
+ then you must either (1) cause the Corresponding Source to be so
+ available, or (2) arrange to deprive yourself of the benefit of the
+ patent license for this particular work, or (3) arrange, in a manner
+ consistent with the requirements of this License, to extend the patent
+ license to downstream recipients.  "Knowingly relying" means you have
+ actual knowledge that, but for the patent license, your conveying the
+ covered work in a country, or your recipient's use of the covered work
+ in a country, would infringe one or more identifiable patents in that
+ country that you have reason to believe are valid.
+ .
+   If, pursuant to or in connection with a single transaction or
+ arrangement, you convey, or propagate by procuring conveyance of, a
+ covered work, and grant a patent license to some of the parties
+ receiving the covered work authorizing them to use, propagate, modify
+ or convey a specific copy of the covered work, then the patent license
+ you grant is automatically extended to all recipients of the covered
+ work and works based on it.
+ .
+   A patent license is "discriminatory" if it does not include within
+ the scope of its coverage, prohibits the exercise of, or is
+ conditioned on the non-exercise of one or more of the rights that are
+ specifically granted under this License.  You may not convey a covered
+ work if you are a party to an arrangement with a third party that is
+ in the business of distributing software, under which you make payment
+ to the third party based on the extent of your activity of conveying
+ the work, and under which the third party grants, to any of the
+ parties who would receive the covered work from you, a discriminatory
+ patent license (a) in connection with copies of the covered work
+ conveyed by you (or copies made from those copies), or (b) primarily
+ for and in connection with specific products or compilations that
+ contain the covered work, unless you entered into that arrangement,
+ or that patent license was granted, prior to 28 March 2007.
+ .
+   Nothing in this License shall be construed as excluding or limiting
+ any implied license or other defenses to infringement that may
+ otherwise be available to you under applicable patent law.
+ .
+   12. No Surrender of Others' Freedom.
+ .
+   If conditions are imposed on you (whether by court order, agreement or
+ otherwise) that contradict the conditions of this License, they do not
+ excuse you from the conditions of this License.  If you cannot convey a
+ covered work so as to satisfy simultaneously your obligations under this
+ License and any other pertinent obligations, then as a consequence you may
+ not convey it at all.  For example, if you agree to terms that obligate you
+ to collect a royalty for further conveying from those to whom you convey
+ the Program, the only way you could satisfy both those terms and this
+ License would be to refrain entirely from conveying the Program.
+ .
+   13. Use with the GNU Affero General Public License.
+ .
+   Notwithstanding any other provision of this License, you have
+ permission to link or combine any covered work with a work licensed
+ under version 3 of the GNU Affero General Public License into a single
+ combined work, and to convey the resulting work.  The terms of this
+ License will continue to apply to the part which is the covered work,
+ but the special requirements of the GNU Affero General Public License,
+ section 13, concerning interaction through a network will apply to the
+ combination as such.
+ .
+   14. Revised Versions of this License.
+ .
+   The Free Software Foundation may publish revised and/or new versions of
+ the GNU General Public License from time to time.  Such new versions will
+ be similar in spirit to the present version, but may differ in detail to
+ address new problems or concerns.
+ .
+   Each version is given a distinguishing version number.  If the
+ Program specifies that a certain numbered version of the GNU General
+ Public License "or any later version" applies to it, you have the
+ option of following the terms and conditions either of that numbered
+ version or of any later version published by the Free Software
+ Foundation.  If the Program does not specify a version number of the
+ GNU General Public License, you may choose any version ever published
+ by the Free Software Foundation.
+ .
+   If the Program specifies that a proxy can decide which future
+ versions of the GNU General Public License can be used, that proxy's
+ public statement of acceptance of a version permanently authorizes you
+ to choose that version for the Program.
+ .
+   Later license versions may give you additional or different
+ permissions.  However, no additional obligations are imposed on any
+ author or copyright holder as a result of your choosing to follow a
+ later version.
+ .
+   15. Disclaimer of Warranty.
+ .
+   THERE IS NO WARRANTY FOR THE PROGRAM, TO THE EXTENT PERMITTED BY
+ APPLICABLE LAW.  EXCEPT WHEN OTHERWISE STATED IN WRITING THE COPYRIGHT
+ HOLDERS AND/OR OTHER PARTIES PROVIDE THE PROGRAM "AS IS" WITHOUT WARRANTY
+ OF ANY KIND, EITHER EXPRESSED OR IMPLIED, INCLUDING, BUT NOT LIMITED TO,
+ THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR
+ PURPOSE.  THE ENTIRE RISK AS TO THE QUALITY AND PERFORMANCE OF THE PROGRAM
+ IS WITH YOU.  SHOULD THE PROGRAM PROVE DEFECTIVE, YOU ASSUME THE COST OF
+ ALL NECESSARY SERVICING, REPAIR OR CORRECTION.
+ .
+   16. Limitation of Liability.
+ .
+   IN NO EVENT UNLESS REQUIRED BY APPLICABLE LAW OR AGREED TO IN WRITING
+ WILL ANY COPYRIGHT HOLDER, OR ANY OTHER PARTY WHO MODIFIES AND/OR CONVEYS
+ THE PROGRAM AS PERMITTED ABOVE, BE LIABLE TO YOU FOR DAMAGES, INCLUDING ANY
+ GENERAL, SPECIAL, INCIDENTAL OR CONSEQUENTIAL DAMAGES ARISING OUT OF THE
+ USE OR INABILITY TO USE THE PROGRAM (INCLUDING BUT NOT LIMITED TO LOSS OF
+ DATA OR DATA BEING RENDERED INACCURATE OR LOSSES SUSTAINED BY YOU OR THIRD
+ PARTIES OR A FAILURE OF THE PROGRAM TO OPERATE WITH ANY OTHER PROGRAMS),
+ EVEN IF SUCH HOLDER OR OTHER PARTY HAS BEEN ADVISED OF THE POSSIBILITY OF
+ SUCH DAMAGES.
+ .
+   17. Interpretation of Sections 15 and 16.
+ .
+   If the disclaimer of warranty and limitation of liability provided
+ above cannot be given local legal effect according to their terms,
+ reviewing courts shall apply local law that most closely approximates
+ an absolute waiver of all civil liability in connection with the
+ Program, unless a warranty or assumption of liability accompanies a
+ copy of the Program in return for a fee.
+ .
+                      END OF TERMS AND CONDITIONS
+ .
+             How to Apply These Terms to Your New Programs
+ .
+   If you develop a new program, and you want it to be of the greatest
+ possible use to the public, the best way to achieve this is to make it
+ free software which everyone can redistribute and change under these terms.
+ .
+   To do so, attach the following notices to the program.  It is safest
+ to attach them to the start of each source file to most effectively
+ state the exclusion of warranty; and each file should have at least
+ the "copyright" line and a pointer to where the full notice is found.
+ .
+     <one line to give the program's name and a brief idea of what it does.>
+     Copyright (C) <year>  <name of author>
+ .
+     This program is free software: you can redistribute it and/or modify
+     it under the terms of the GNU General Public License as published by
+     the Free Software Foundation, either version 3 of the License, or
+     (at your option) any later version.
+ .
+     This program is distributed in the hope that it will be useful,
+     but WITHOUT ANY WARRANTY; without even the implied warranty of
+     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+     GNU General Public License for more details.
+ .
+     You should have received a copy of the GNU General Public License
+     along with this program.  If not, see <https://www.gnu.org/licenses/>.
+ .
+ Also add information on how to contact you by electronic and paper mail.
+ .
+   If the program does terminal interaction, make it output a short
+ notice like this when it starts in an interactive mode:
+ .
+     <program>  Copyright (C) <year>  <name of author>
+     This program comes with ABSOLUTELY NO WARRANTY; for details type `show w'.
+     This is free software, and you are welcome to redistribute it
+     under certain conditions; type `show c' for details.
+ .
+ The hypothetical commands `show w' and `show c' should show the appropriate
+ parts of the General Public License.  Of course, your program's commands
+ might be different; for a GUI interface, you would use an "about box".
+ .
+   You should also get your employer (if you work as a programmer) or school,
+ if any, to sign a "copyright disclaimer" for the program, if necessary.
+ For more information on this, and how to apply and follow the GNU GPL, see
+ <https://www.gnu.org/licenses/>.
+ .
+   The GNU General Public License does not permit incorporating your program
+ into proprietary programs.  If your program is a subroutine library, you
+ may consider it more useful to permit linking proprietary applications with
+ the library.  If this is what you want to do, use the GNU Lesser General
+ Public License instead of this License.  But first, please read
+ <https://www.gnu.org/licenses/why-not-lgpl.html>.
+ .
+ As a special exception, you may create a larger work that contains
+ part or all of the Bison parser skeleton and distribute that work
+ under terms of your choice, so long as that work isn't itself a
+ parser generator using the skeleton or a modified version thereof
+ as a parser skeleton.  Alternatively, if you modify or redistribute
+ the parser skeleton itself, you may (at your option) remove this
+ special exception, which will cause the skeleton and the resulting
+ Bison output files to be licensed under the GNU General Public
+ License without this special exception.
+ .
+ This special exception was added by the Free Software Foundation in
+ version 2.2 of Bison.
